@@ -1,0 +1,3772 @@
+{
+  "version": 1,
+  "dirs": {
+    ".cargo": {},
+    ".github": {},
+    ".github/ISSUE_TEMPLATE": {},
+    ".github/actions": {},
+    ".github/actions/vcpkg-cache-restore": {},
+    ".github/actions/vcpkg-cache-save": {},
+    ".github/patches": {},
+    ".github/requirements": {},
+    ".github/scripts": {},
+    ".github/workflows": {},
+    "appimage": {},
+    "docs": {},
+    "examples": {},
+    "fastlane": {},
+    "fastlane/metadata": {},
+    "fastlane/metadata/android": {},
+    "fastlane/metadata/android/en-US": {},
+    "fastlane/metadata/android/en-US/images": {},
+    "fastlane/metadata/android/en-US/images/phoneScreenshots": {},
+    "fastlane/metadata/android/en-US/images/sevenInchScreenshots": {},
+    "fastlane/metadata/android/es-ES": {},
+    "fastlane/metadata/android/fr-FR": {},
+    "fastlane/metadata/android/it-IT": {},
+    "fastlane/metadata/android/nl-NL": {},
+    "fastlane/metadata/android/pt-BR": {},
+    "fastlane/metadata/android/zh-CN": {},
+    "flatpak": {},
+    "flutter": {},
+    "flutter/android": {},
+    "flutter/android/app": {},
+    "flutter/android/app/src": {},
+    "flutter/android/app/src/debug": {},
+    "flutter/android/app/src/main": {},
+    "flutter/android/app/src/main/kotlin": {},
+    "flutter/android/app/src/main/kotlin/com": {},
+    "flutter/android/app/src/main/kotlin/com/carriez": {},
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb": {},
+    "flutter/android/app/src/main/res": {},
+    "flutter/android/app/src/main/res/drawable": {},
+    "flutter/android/app/src/main/res/drawable-v21": {},
+    "flutter/android/app/src/main/res/mipmap-anydpi-v26": {},
+    "flutter/android/app/src/main/res/mipmap-hdpi": {},
+    "flutter/android/app/src/main/res/mipmap-mdpi": {},
+    "flutter/android/app/src/main/res/mipmap-xhdpi": {},
+    "flutter/android/app/src/main/res/mipmap-xxhdpi": {},
+    "flutter/android/app/src/main/res/mipmap-xxxhdpi": {},
+    "flutter/android/app/src/main/res/values": {},
+    "flutter/android/app/src/main/res/values-night": {},
+    "flutter/android/app/src/main/res/xml": {},
+    "flutter/android/app/src/profile": {},
+    "flutter/android/gradle": {},
+    "flutter/android/gradle/wrapper": {},
+    "flutter/assets": {},
+    "flutter/ios": {},
+    "flutter/ios/Flutter": {},
+    "flutter/ios/Runner": {},
+    "flutter/ios/Runner.xcodeproj": {},
+    "flutter/ios/Runner.xcodeproj/project.xcworkspace": {},
+    "flutter/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata": {},
+    "flutter/ios/Runner.xcodeproj/xcshareddata": {},
+    "flutter/ios/Runner.xcodeproj/xcshareddata/xcschemes": {},
+    "flutter/ios/Runner.xcworkspace": {},
+    "flutter/ios/Runner.xcworkspace/xcshareddata": {},
+    "flutter/ios/Runner/Assets.xcassets": {},
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset": {},
+    "flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset": {},
+    "flutter/ios/Runner/Base.lproj": {},
+    "flutter/lib": {},
+    "flutter/lib/common": {},
+    "flutter/lib/common/formatter": {},
+    "flutter/lib/common/hbbs": {},
+    "flutter/lib/common/widgets": {},
+    "flutter/lib/common/widgets/keyboard_shortcuts": {},
+    "flutter/lib/desktop": {},
+    "flutter/lib/desktop/pages": {},
+    "flutter/lib/desktop/screen": {},
+    "flutter/lib/desktop/widgets": {},
+    "flutter/lib/mobile": {},
+    "flutter/lib/mobile/pages": {},
+    "flutter/lib/mobile/widgets": {},
+    "flutter/lib/models": {},
+    "flutter/lib/native": {},
+    "flutter/lib/utils": {},
+    "flutter/lib/web": {},
+    "flutter/linux": {},
+    "flutter/linux/flutter": {},
+    "flutter/macos": {},
+    "flutter/macos/Flutter": {},
+    "flutter/macos/Runner": {},
+    "flutter/macos/Runner.xcodeproj": {},
+    "flutter/macos/Runner.xcodeproj/project.xcworkspace": {},
+    "flutter/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata": {},
+    "flutter/macos/Runner.xcodeproj/xcshareddata": {},
+    "flutter/macos/Runner.xcodeproj/xcshareddata/xcschemes": {},
+    "flutter/macos/Runner.xcworkspace": {},
+    "flutter/macos/Runner.xcworkspace/xcshareddata": {},
+    "flutter/macos/Runner/Base.lproj": {},
+    "flutter/macos/Runner/Configs": {},
+    "flutter/test": {},
+    "flutter/test/fixtures": {},
+    "flutter/windows": {},
+    "flutter/windows/flutter": {},
+    "flutter/windows/runner": {},
+    "flutter/windows/runner/resources": {},
+    "libs": {},
+    "libs/base": {},
+    "libs/base/examples": {},
+    "libs/base/protos": {},
+    "libs/base/src": {},
+    "libs/base/src/config": {},
+    "libs/base/src/fs": {},
+    "libs/base/src/fs/tests": {},
+    "libs/base/src/platform": {},
+    "libs/base/src/platform/linux": {},
+    "libs/base/src/protos": {},
+    "libs/clipboard": {},
+    "libs/clipboard/docs": {},
+    "libs/clipboard/docs/assets": {},
+    "libs/clipboard/src": {},
+    "libs/clipboard/src/platform": {},
+    "libs/clipboard/src/platform/unix": {},
+    "libs/clipboard/src/platform/unix/fuse": {},
+    "libs/clipboard/src/platform/unix/macos": {},
+    "libs/clipboard/src/windows": {},
+    "libs/enigo": {},
+    "libs/enigo/.github": {},
+    "libs/enigo/.github/ISSUE_TEMPLATE": {},
+    "libs/enigo/.vscode": {},
+    "libs/enigo/examples": {},
+    "libs/enigo/src": {},
+    "libs/enigo/src/linux": {},
+    "libs/enigo/src/macos": {},
+    "libs/enigo/src/win": {},
+    "libs/hbb_common": {},
+    "libs/hbb_common/examples": {},
+    "libs/hbb_common/protos": {},
+    "libs/hbb_common/src": {},
+    "libs/hbb_common/src/config": {},
+    "libs/hbb_common/src/protos": {},
+    "libs/hbb_common/src/websocket": {},
+    "libs/hbb_common/tests": {},
+    "libs/hbb_common/tests/data": {},
+    "libs/libxdo-sys-stub": {},
+    "libs/libxdo-sys-stub/src": {},
+    "libs/portable": {},
+    "libs/portable/src": {},
+    "libs/portable/src/res": {},
+    "libs/remote_printer": {},
+    "libs/remote_printer/src": {},
+    "libs/remote_printer/src/setup": {},
+    "libs/scrap": {},
+    "libs/scrap/examples": {},
+    "libs/scrap/src": {},
+    "libs/scrap/src/android": {},
+    "libs/scrap/src/bindings": {},
+    "libs/scrap/src/common": {},
+    "libs/scrap/src/common/hwcodec": {},
+    "libs/scrap/src/common/vram": {},
+    "libs/scrap/src/dxgi": {},
+    "libs/scrap/src/quartz": {},
+    "libs/scrap/src/wayland": {},
+    "libs/scrap/src/x11": {},
+    "libs/virtual_display": {},
+    "libs/virtual_display/dylib": {},
+    "libs/virtual_display/dylib/examples": {},
+    "libs/virtual_display/dylib/src": {},
+    "libs/virtual_display/dylib/src/win10": {},
+    "libs/virtual_display/examples": {},
+    "libs/virtual_display/src": {},
+    "res": {},
+    "res/DEBIAN": {},
+    "res/fdroid": {},
+    "res/fdroid/patches": {},
+    "res/msi": {},
+    "res/msi/CustomActions": {},
+    "res/msi/Package": {},
+    "res/msi/Package/Components": {},
+    "res/msi/Package/Fragments": {},
+    "res/msi/Package/Language": {},
+    "res/msi/Package/UI": {},
+    "res/update": {},
+    "res/vcpkg": {},
+    "res/vcpkg-triplets": {},
+    "res/vcpkg/aom": {},
+    "res/vcpkg/ffmpeg": {},
+    "res/vcpkg/ffmpeg/patch": {},
+    "res/vcpkg/libvpx": {},
+    "res/vcpkg/libyuv": {},
+    "res/vcpkg/mfx-dispatch": {},
+    "res/vcpkg/opus": {},
+    "src": {},
+    "src/audio_resampler": {},
+    "src/client": {},
+    "src/client/tests": {},
+    "src/hbbs_http": {},
+    "src/ipc": {},
+    "src/keyboard": {},
+    "src/lan": {},
+    "src/lang": {},
+    "src/platform": {},
+    "src/platform/linux": {},
+    "src/platform/macos": {},
+    "src/platform/privileges_scripts": {},
+    "src/platform/windows": {},
+    "src/platform/windows/installer_files": {},
+    "src/platform/windows/installer_handoff": {},
+    "src/platform/windows/installer_handoff/directory": {},
+    "src/platform/windows/installer_handoff/directory/tests": {},
+    "src/platform/windows/verified_update": {},
+    "src/privacy_mode": {},
+    "src/server": {},
+    "src/server/audio_service": {},
+    "src/server/connection": {},
+    "src/server/portable_service": {},
+    "src/server/uinput": {},
+    "src/server/uinput/layout": {},
+    "src/server/uinput/layout/source": {},
+    "src/server/video_qos": {},
+    "src/server/video_qos/tests": {},
+    "src/server/video_service": {},
+    "src/server/video_service/static_refresh": {},
+    "src/trusted_devices": {},
+    "src/trusted_devices/tests": {},
+    "src/ui": {},
+    "src/update_metadata": {},
+    "src/updater": {},
+    "src/updater/download": {},
+    "src/whiteboard": {}
+  },
+  "files": {
+    ".cargo/config.toml": {
+      "mtime_ms": 1797671684362
+    },
+    ".gitattributes": {
+      "mtime_ms": 1797671684364
+    },
+    ".github/FUNDING.yml": {
+      "mtime_ms": 1797671684367
+    },
+    ".github/ISSUE_TEMPLATE/bug_report.yaml": {
+      "mtime_ms": 1797671684371
+    },
+    ".github/ISSUE_TEMPLATE/config.yml": {
+      "mtime_ms": 1797671684371
+    },
+    ".github/actions/vcpkg-cache-restore/action.yml": {
+      "mtime_ms": 1797671684374
+    },
+    ".github/actions/vcpkg-cache-save/action.yml": {
+      "mtime_ms": 1797671684376
+    },
+    ".github/patches/apply_flutter_3.44_source_patches.sh": {
+      "mtime_ms": 1797671684376
+    },
+    ".github/patches/apply_flutter_3.44_web_patches.sh": {
+      "mtime_ms": 1797671684376
+    },
+    ".github/patches/flutter_3.22_bridge_pubspec.lock.diff": {
+      "mtime_ms": 1797671684376
+    },
+    ".github/patches/flutter_3.24.4_dropdown_menu_enableFilter.diff": {
+      "mtime_ms": 1797671684380
+    },
+    ".github/patches/flutter_3.44_pubspec.lock.diff": {
+      "mtime_ms": 1797671684380
+    },
+    ".github/pull_request_template.md": {
+      "mtime_ms": 1797671684382
+    },
+    ".github/requirements/sign-files.txt": {
+      "mtime_ms": 1797671684385
+    },
+    ".github/scripts/sign-macos-app.sh": {
+      "mtime_ms": 1797671684385
+    },
+    ".github/workflows/bridge.yml": {
+      "mtime_ms": 1797671684385
+    },
+    ".github/workflows/ci.yml": {
+      "mtime_ms": 1797671684389
+    },
+    ".github/workflows/clear-cache.yml": {
+      "mtime_ms": 1797671684389
+    },
+    ".github/workflows/fdroid.yml": {
+      "mtime_ms": 1797671684393
+    },
+    ".github/workflows/flutter-build.yml": {
+      "mtime_ms": 1797671684394
+    },
+    ".github/workflows/flutter-ci.yml": {
+      "mtime_ms": 1797671684394
+    },
+    ".github/workflows/flutter-nightly.yml": {
+      "mtime_ms": 1797671684397
+    },
+    ".github/workflows/flutter-tag.yml": {
+      "mtime_ms": 1797671684399
+    },
+    ".github/workflows/pr-evidence-check.yml": {
+      "mtime_ms": 1797671684401
+    },
+    ".github/workflows/third-party-RustDeskTempTopMostWindow.yml": {
+      "mtime_ms": 1797671684403
+    },
+    ".github/workflows/update-webpki-roots.yml": {
+      "mtime_ms": 1797671684407
+    },
+    ".gitignore": {
+      "mtime_ms": 1797671910902
+    },
+    ".gitmodules": {
+      "mtime_ms": 1797671684412
+    },
+    "AGENTS.md": {
+      "mtime_ms": 1797671684412
+    },
+    "Cargo.lock": {
+      "mtime_ms": 1797671684417
+    },
+    "Cargo.toml": {
+      "mtime_ms": 1797671684420
+    },
+    "Dockerfile": {
+      "mtime_ms": 1797671684420
+    },
+    "FORK.md": {
+      "mtime_ms": 1797671857304
+    },
+    "GEMINI.md": {
+      "mtime_ms": 1797671684425
+    },
+    "LICENCE": {
+      "mtime_ms": 1797671684425
+    },
+    "README.md": {
+      "mtime_ms": 1797671684429
+    },
+    "appimage/AppImageBuilder-aarch64.yml": {
+      "mtime_ms": 1797671684429
+    },
+    "appimage/AppImageBuilder-x86_64.yml": {
+      "mtime_ms": 1797671684433
+    },
+    "appimage/apprun-no-empty-library-path.patch": {
+      "mtime_ms": 1797671684434
+    },
+    "appimage/apprun-split-arguments.patch": {
+      "mtime_ms": 1797671684434
+    },
+    "appimage/build-apprun.sh": {
+      "mtime_ms": 1797671684438
+    },
+    "appimage/ubuntu-archive-keyring.asc": {
+      "mtime_ms": 1797671684438
+    },
+    "build.py": {
+      "mtime_ms": 1797671684442
+    },
+    "build.rs": {
+      "mtime_ms": 1797671684443
+    },
+    "docs/CODE_OF_CONDUCT-DE.md": {
+      "mtime_ms": 1797671684444
+    },
+    "docs/CODE_OF_CONDUCT-FR.md": {
+      "mtime_ms": 1797671684448
+    },
+    "docs/CODE_OF_CONDUCT-JP.md": {
+      "mtime_ms": 1797671684448
+    },
+    "docs/CODE_OF_CONDUCT-KR.md": {
+      "mtime_ms": 1797671684452
+    },
+    "docs/CODE_OF_CONDUCT-NL.md": {
+      "mtime_ms": 1797671684452
+    },
+    "docs/CODE_OF_CONDUCT-NO.md": {
+      "mtime_ms": 1797671684455
+    },
+    "docs/CODE_OF_CONDUCT-PL.md": {
+      "mtime_ms": 1797671684458
+    },
+    "docs/CODE_OF_CONDUCT-RO.md": {
+      "mtime_ms": 1797671684459
+    },
+    "docs/CODE_OF_CONDUCT-RU.md": {
+      "mtime_ms": 1797671684461
+    },
+    "docs/CODE_OF_CONDUCT-TR.md": {
+      "mtime_ms": 1797671684461
+    },
+    "docs/CODE_OF_CONDUCT-ZH.md": {
+      "mtime_ms": 1797671684461
+    },
+    "docs/CODE_OF_CONDUCT.md": {
+      "mtime_ms": 1797671684464
+    },
+    "docs/CONTRIBUTING-DE.md": {
+      "mtime_ms": 1797671684465
+    },
+    "docs/CONTRIBUTING-FR.md": {
+      "mtime_ms": 1797671684465
+    },
+    "docs/CONTRIBUTING-ID.md": {
+      "mtime_ms": 1797671684470
+    },
+    "docs/CONTRIBUTING-IT.md": {
+      "mtime_ms": 1797671684470
+    },
+    "docs/CONTRIBUTING-JP.md": {
+      "mtime_ms": 1797671684474
+    },
+    "docs/CONTRIBUTING-KR.md": {
+      "mtime_ms": 1797671684476
+    },
+    "docs/CONTRIBUTING-NL.md": {
+      "mtime_ms": 1797671684476
+    },
+    "docs/CONTRIBUTING-NO.md": {
+      "mtime_ms": 1797671684479
+    },
+    "docs/CONTRIBUTING-PL.md": {
+      "mtime_ms": 1797671684479
+    },
+    "docs/CONTRIBUTING-RO.md": {
+      "mtime_ms": 1797671684479
+    },
+    "docs/CONTRIBUTING-RU.md": {
+      "mtime_ms": 1797671684483
+    },
+    "docs/CONTRIBUTING-TR.md": {
+      "mtime_ms": 1797671684485
+    },
+    "docs/CONTRIBUTING-ZH.md": {
+      "mtime_ms": 1797671684488
+    },
+    "docs/CONTRIBUTING.md": {
+      "mtime_ms": 1797671684488
+    },
+    "docs/README-AR.md": {
+      "mtime_ms": 1797671684491
+    },
+    "docs/README-BN.md": {
+      "mtime_ms": 1797671684492
+    },
+    "docs/README-CS.md": {
+      "mtime_ms": 1797671684492
+    },
+    "docs/README-DA.md": {
+      "mtime_ms": 1797671684494
+    },
+    "docs/README-DE.md": {
+      "mtime_ms": 1797671684496
+    },
+    "docs/README-EO.md": {
+      "mtime_ms": 1797671684496
+    },
+    "docs/README-ES.md": {
+      "mtime_ms": 1797671684499
+    },
+    "docs/README-FA.md": {
+      "mtime_ms": 1797671684501
+    },
+    "docs/README-FI.md": {
+      "mtime_ms": 1797671684501
+    },
+    "docs/README-FR.md": {
+      "mtime_ms": 1797671684505
+    },
+    "docs/README-GR.md": {
+      "mtime_ms": 1797671684505
+    },
+    "docs/README-HU.md": {
+      "mtime_ms": 1797671684507
+    },
+    "docs/README-ID.md": {
+      "mtime_ms": 1797671684507
+    },
+    "docs/README-IT.md": {
+      "mtime_ms": 1797671684510
+    },
+    "docs/README-JP.md": {
+      "mtime_ms": 1797671684510
+    },
+    "docs/README-KA.md": {
+      "mtime_ms": 1797671684510
+    },
+    "docs/README-KR.md": {
+      "mtime_ms": 1797671684510
+    },
+    "docs/README-ML.md": {
+      "mtime_ms": 1797671684514
+    },
+    "docs/README-NL.md": {
+      "mtime_ms": 1797671684515
+    },
+    "docs/README-NO.md": {
+      "mtime_ms": 1797671684516
+    },
+    "docs/README-PL.md": {
+      "mtime_ms": 1797671684518
+    },
+    "docs/README-PTBR.md": {
+      "mtime_ms": 1797671684518
+    },
+    "docs/README-PTPT.md": {
+      "mtime_ms": 1797671684518
+    },
+    "docs/README-RO.md": {
+      "mtime_ms": 1797671684522
+    },
+    "docs/README-RU.md": {
+      "mtime_ms": 1797671684524
+    },
+    "docs/README-TR.md": {
+      "mtime_ms": 1797671684524
+    },
+    "docs/README-UA.md": {
+      "mtime_ms": 1797671684527
+    },
+    "docs/README-VN.md": {
+      "mtime_ms": 1797671684527
+    },
+    "docs/README-ZH.md": {
+      "mtime_ms": 1797671684527
+    },
+    "docs/SECURITY-DE.md": {
+      "mtime_ms": 1797671684531
+    },
+    "docs/SECURITY-FR.md": {
+      "mtime_ms": 1797671684531
+    },
+    "docs/SECURITY-IT.md": {
+      "mtime_ms": 1797671684531
+    },
+    "docs/SECURITY-JP.md": {
+      "mtime_ms": 1797671684534
+    },
+    "docs/SECURITY-KR.md": {
+      "mtime_ms": 1797671684536
+    },
+    "docs/SECURITY-NL.md": {
+      "mtime_ms": 1797671684539
+    },
+    "docs/SECURITY-NO.md": {
+      "mtime_ms": 1797671684540
+    },
+    "docs/SECURITY-PL.md": {
+      "mtime_ms": 1797671684540
+    },
+    "docs/SECURITY-RO.md": {
+      "mtime_ms": 1797671684543
+    },
+    "docs/SECURITY-RU.md": {
+      "mtime_ms": 1797671684543
+    },
+    "docs/SECURITY-TR.md": {
+      "mtime_ms": 1797671684545
+    },
+    "docs/SECURITY.md": {
+      "mtime_ms": 1797671684545
+    },
+    "entrypoint.sh": {
+      "mtime_ms": 1797671684547
+    },
+    "examples/ipc.rs": {
+      "mtime_ms": 1797671684549
+    },
+    "fastlane/metadata/android/en-US/full_description.txt": {
+      "mtime_ms": 1797671684551
+    },
+    "fastlane/metadata/android/en-US/images/icon.png": {
+      "mtime_ms": 1797671906875
+    },
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/1.png": {
+      "mtime_ms": 1797671906875
+    },
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/2.png": {
+      "mtime_ms": 1797671906883
+    },
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/3.png": {
+      "mtime_ms": 1797671906888
+    },
+    "fastlane/metadata/android/en-US/images/phoneScreenshots/4.png": {
+      "mtime_ms": 1797671906892
+    },
+    "fastlane/metadata/android/en-US/images/sevenInchScreenshots/5.png": {
+      "mtime_ms": 1797671906895
+    },
+    "fastlane/metadata/android/en-US/images/sevenInchScreenshots/6.png": {
+      "mtime_ms": 1797671906901
+    },
+    "fastlane/metadata/android/en-US/images/sevenInchScreenshots/7.png": {
+      "mtime_ms": 1797671906910
+    },
+    "fastlane/metadata/android/en-US/images/sevenInchScreenshots/8.png": {
+      "mtime_ms": 1797671906916
+    },
+    "fastlane/metadata/android/en-US/short_description.txt": {
+      "mtime_ms": 1797671684584
+    },
+    "fastlane/metadata/android/es-ES/full_description.txt": {
+      "mtime_ms": 1797671684588
+    },
+    "fastlane/metadata/android/es-ES/short_description.txt": {
+      "mtime_ms": 1797671684588
+    },
+    "fastlane/metadata/android/fr-FR/full_description.txt": {
+      "mtime_ms": 1797671684588
+    },
+    "fastlane/metadata/android/fr-FR/short_description.txt": {
+      "mtime_ms": 1797671684592
+    },
+    "fastlane/metadata/android/it-IT/full_description.txt": {
+      "mtime_ms": 1797671684592
+    },
+    "fastlane/metadata/android/it-IT/short_description.txt": {
+      "mtime_ms": 1797671684594
+    },
+    "fastlane/metadata/android/nl-NL/full_description.txt": {
+      "mtime_ms": 1797671684594
+    },
+    "fastlane/metadata/android/nl-NL/short_description.txt": {
+      "mtime_ms": 1797671684594
+    },
+    "fastlane/metadata/android/pt-BR/full_description.txt": {
+      "mtime_ms": 1797671684597
+    },
+    "fastlane/metadata/android/pt-BR/short_description.txt": {
+      "mtime_ms": 1797671684597
+    },
+    "fastlane/metadata/android/zh-CN/full_description.txt": {
+      "mtime_ms": 1797671684597
+    },
+    "fastlane/metadata/android/zh-CN/short_description.txt": {
+      "mtime_ms": 1797671684601
+    },
+    "flatpak/com.rustdesk.RustDesk.metainfo.xml": {
+      "mtime_ms": 1797671684601
+    },
+    "flatpak/rustdesk.json": {
+      "mtime_ms": 1797671684604
+    },
+    "flutter/.gitattributes": {
+      "mtime_ms": 1797671684606
+    },
+    "flutter/.gitignore": {
+      "mtime_ms": 1797671684606
+    },
+    "flutter/.metadata": {
+      "mtime_ms": 1797671684606
+    },
+    "flutter/README.md": {
+      "mtime_ms": 1797671684606
+    },
+    "flutter/analysis_options.yaml": {
+      "mtime_ms": 1797671684606
+    },
+    "flutter/android/.gitignore": {
+      "mtime_ms": 1797671684610
+    },
+    "flutter/android/app/build.gradle": {
+      "mtime_ms": 1797671684610
+    },
+    "flutter/android/app/proguard-rules": {
+      "mtime_ms": 1797671684610
+    },
+    "flutter/android/app/src/debug/AndroidManifest.xml": {
+      "mtime_ms": 1797671684613
+    },
+    "flutter/android/app/src/main/AndroidManifest.xml": {
+      "mtime_ms": 1797671684614
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/AudioRecordHandle.kt": {
+      "mtime_ms": 1797671684614
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/BootReceiver.kt": {
+      "mtime_ms": 1797671684618
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/DocumentDescriptors.kt": {
+      "mtime_ms": 1797671684618
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/DocumentLogs.kt": {
+      "mtime_ms": 1797671684621
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/DocumentPicker.kt": {
+      "mtime_ms": 1797671684622
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/DocumentStorage.kt": {
+      "mtime_ms": 1797671684624
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/DocumentTree.kt": {
+      "mtime_ms": 1797671684624
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/FloatingWindowService.kt": {
+      "mtime_ms": 1797671684627
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/InputService.kt": {
+      "mtime_ms": 1797671684627
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/KeyboardKeyEventMapper.kt": {
+      "mtime_ms": 1797671684627
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/MainActivity.kt": {
+      "mtime_ms": 1797671684629
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/MainApplication.kt": {
+      "mtime_ms": 1797671684629
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/MainService.kt": {
+      "mtime_ms": 1797671684631
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/PermissionRequestTransparentActivity.kt": {
+      "mtime_ms": 1797671684631
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/RdClipboardManager.kt": {
+      "mtime_ms": 1797671684634
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/VolumeController.kt": {
+      "mtime_ms": 1797671684637
+    },
+    "flutter/android/app/src/main/kotlin/com/carriez/flutter_hbb/common.kt": {
+      "mtime_ms": 1797671684637
+    },
+    "flutter/android/app/src/main/kotlin/ffi.kt": {
+      "mtime_ms": 1797671684640
+    },
+    "flutter/android/app/src/main/res/drawable-v21/launch_background.xml": {
+      "mtime_ms": 1797671684640
+    },
+    "flutter/android/app/src/main/res/drawable/check_blue.xml": {
+      "mtime_ms": 1797671684642
+    },
+    "flutter/android/app/src/main/res/drawable/close_red.xml": {
+      "mtime_ms": 1797671684642
+    },
+    "flutter/android/app/src/main/res/drawable/floating_window.xml": {
+      "mtime_ms": 1797671684644
+    },
+    "flutter/android/app/src/main/res/drawable/launch_background.xml": {
+      "mtime_ms": 1797671684644
+    },
+    "flutter/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml": {
+      "mtime_ms": 1797671684646
+    },
+    "flutter/android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml": {
+      "mtime_ms": 1797671684647
+    },
+    "flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher.png": {
+      "mtime_ms": 1797671906923
+    },
+    "flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png": {
+      "mtime_ms": 1797671906926
+    },
+    "flutter/android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png": {
+      "mtime_ms": 1797671906927
+    },
+    "flutter/android/app/src/main/res/mipmap-hdpi/ic_stat_logo.png": {
+      "mtime_ms": 1797671906927
+    },
+    "flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher.png": {
+      "mtime_ms": 1797671906927
+    },
+    "flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png": {
+      "mtime_ms": 1797671906932
+    },
+    "flutter/android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png": {
+      "mtime_ms": 1797671906934
+    },
+    "flutter/android/app/src/main/res/mipmap-mdpi/ic_stat_logo.png": {
+      "mtime_ms": 1797671906934
+    },
+    "flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png": {
+      "mtime_ms": 1797671906937
+    },
+    "flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png": {
+      "mtime_ms": 1797671906941
+    },
+    "flutter/android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png": {
+      "mtime_ms": 1797671906941
+    },
+    "flutter/android/app/src/main/res/mipmap-xhdpi/ic_stat_logo.png": {
+      "mtime_ms": 1797671906941
+    },
+    "flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png": {
+      "mtime_ms": 1797671906944
+    },
+    "flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png": {
+      "mtime_ms": 1797671906945
+    },
+    "flutter/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png": {
+      "mtime_ms": 1797671906945
+    },
+    "flutter/android/app/src/main/res/mipmap-xxhdpi/ic_stat_logo.png": {
+      "mtime_ms": 1797671906948
+    },
+    "flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png": {
+      "mtime_ms": 1797671906950
+    },
+    "flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png": {
+      "mtime_ms": 1797671906950
+    },
+    "flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png": {
+      "mtime_ms": 1797671906955
+    },
+    "flutter/android/app/src/main/res/mipmap-xxxhdpi/ic_stat_logo.png": {
+      "mtime_ms": 1797671906957
+    },
+    "flutter/android/app/src/main/res/values-night/styles.xml": {
+      "mtime_ms": 1797671684677
+    },
+    "flutter/android/app/src/main/res/values/colors.xml": {
+      "mtime_ms": 1797671684680
+    },
+    "flutter/android/app/src/main/res/values/ic_launcher_background.xml": {
+      "mtime_ms": 1797671684680
+    },
+    "flutter/android/app/src/main/res/values/strings.xml": {
+      "mtime_ms": 1797671684680
+    },
+    "flutter/android/app/src/main/res/values/styles.xml": {
+      "mtime_ms": 1797671684680
+    },
+    "flutter/android/app/src/main/res/xml/accessibility_service_config.xml": {
+      "mtime_ms": 1797671684684
+    },
+    "flutter/android/app/src/profile/AndroidManifest.xml": {
+      "mtime_ms": 1797671684686
+    },
+    "flutter/android/build.gradle": {
+      "mtime_ms": 1797671684688
+    },
+    "flutter/android/flutter_hbb_android.iml": {
+      "mtime_ms": 1797671906957
+    },
+    "flutter/android/gradle.properties": {
+      "mtime_ms": 1797671684688
+    },
+    "flutter/android/gradle/wrapper/gradle-wrapper.properties": {
+      "mtime_ms": 1797671684688
+    },
+    "flutter/android/settings.gradle": {
+      "mtime_ms": 1797671684692
+    },
+    "flutter/assets/actions.svg": {
+      "mtime_ms": 1797671906959
+    },
+    "flutter/assets/actions_mobile.svg": {
+      "mtime_ms": 1797671906959
+    },
+    "flutter/assets/address_book.ttf": {
+      "mtime_ms": 1797671684697
+    },
+    "flutter/assets/android.svg": {
+      "mtime_ms": 1797671906959
+    },
+    "flutter/assets/arrow.svg": {
+      "mtime_ms": 1797671906963
+    },
+    "flutter/assets/auth-apple.svg": {
+      "mtime_ms": 1797671906965
+    },
+    "flutter/assets/auth-auth0.svg": {
+      "mtime_ms": 1797671906968
+    },
+    "flutter/assets/auth-default.svg": {
+      "mtime_ms": 1797671906968
+    },
+    "flutter/assets/auth-facebook.svg": {
+      "mtime_ms": 1797671906968
+    },
+    "flutter/assets/auth-github.svg": {
+      "mtime_ms": 1797671906973
+    },
+    "flutter/assets/auth-gitlab.svg": {
+      "mtime_ms": 1797671906974
+    },
+    "flutter/assets/auth-google.svg": {
+      "mtime_ms": 1797671906974
+    },
+    "flutter/assets/auth-microsoft.svg": {
+      "mtime_ms": 1797671906977
+    },
+    "flutter/assets/auth-okta.svg": {
+      "mtime_ms": 1797671906977
+    },
+    "flutter/assets/call_end.svg": {
+      "mtime_ms": 1797671906977
+    },
+    "flutter/assets/call_wait.svg": {
+      "mtime_ms": 1797671906977
+    },
+    "flutter/assets/chat.svg": {
+      "mtime_ms": 1797671906981
+    },
+    "flutter/assets/chat2.svg": {
+      "mtime_ms": 1797671906981
+    },
+    "flutter/assets/checkbox-outline.svg": {
+      "mtime_ms": 1797671906985
+    },
+    "flutter/assets/chevron_up_chevron_down.svg": {
+      "mtime_ms": 1797671906987
+    },
+    "flutter/assets/close.svg": {
+      "mtime_ms": 1797671906990
+    },
+    "flutter/assets/device_group.ttf": {
+      "mtime_ms": 1797671684722
+    },
+    "flutter/assets/display.svg": {
+      "mtime_ms": 1797671906990
+    },
+    "flutter/assets/display_switcher.svg": {
+      "mtime_ms": 1797671906990
+    },
+    "flutter/assets/dots.svg": {
+      "mtime_ms": 1797671906994
+    },
+    "flutter/assets/file.svg": {
+      "mtime_ms": 1797671906994
+    },
+    "flutter/assets/file_transfer.svg": {
+      "mtime_ms": 1797671906997
+    },
+    "flutter/assets/folder.svg": {
+      "mtime_ms": 1797671906998
+    },
+    "flutter/assets/folder_new.svg": {
+      "mtime_ms": 1797671907003
+    },
+    "flutter/assets/fullscreen.svg": {
+      "mtime_ms": 1797671907005
+    },
+    "flutter/assets/fullscreen_exit.svg": {
+      "mtime_ms": 1797671907007
+    },
+    "flutter/assets/gestures.ttf": {
+      "mtime_ms": 1797671684736
+    },
+    "flutter/assets/home.svg": {
+      "mtime_ms": 1797671907007
+    },
+    "flutter/assets/icon.svg": {
+      "mtime_ms": 1797671907007
+    },
+    "flutter/assets/insecure.svg": {
+      "mtime_ms": 1797671907007
+    },
+    "flutter/assets/insecure_relay.svg": {
+      "mtime_ms": 1797671907011
+    },
+    "flutter/assets/kb_layout_iso.svg": {
+      "mtime_ms": 1797671907011
+    },
+    "flutter/assets/kb_layout_not_iso.svg": {
+      "mtime_ms": 1797671907013
+    },
+    "flutter/assets/keyboard_mouse.svg": {
+      "mtime_ms": 1797671907016
+    },
+    "flutter/assets/linux.svg": {
+      "mtime_ms": 1797671907016
+    },
+    "flutter/assets/mac.svg": {
+      "mtime_ms": 1797671907020
+    },
+    "flutter/assets/message_24dp_5F6368.svg": {
+      "mtime_ms": 1797671907021
+    },
+    "flutter/assets/more.ttf": {
+      "mtime_ms": 1797671684749
+    },
+    "flutter/assets/peer_searchbar.ttf": {
+      "mtime_ms": 1797671684750
+    },
+    "flutter/assets/pinned.svg": {
+      "mtime_ms": 1797671907021
+    },
+    "flutter/assets/rec.svg": {
+      "mtime_ms": 1797671907021
+    },
+    "flutter/assets/record_screen.svg": {
+      "mtime_ms": 1797671907026
+    },
+    "flutter/assets/refresh.svg": {
+      "mtime_ms": 1797671907026
+    },
+    "flutter/assets/scam.png": {
+      "mtime_ms": 1797671907035
+    },
+    "flutter/assets/screen.svg": {
+      "mtime_ms": 1797671907039
+    },
+    "flutter/assets/search.svg": {
+      "mtime_ms": 1797671907039
+    },
+    "flutter/assets/secure.svg": {
+      "mtime_ms": 1797671907041
+    },
+    "flutter/assets/secure_relay.svg": {
+      "mtime_ms": 1797671907041
+    },
+    "flutter/assets/tabbar.ttf": {
+      "mtime_ms": 1797671684771
+    },
+    "flutter/assets/transfer.svg": {
+      "mtime_ms": 1797671907043
+    },
+    "flutter/assets/trash.svg": {
+      "mtime_ms": 1797671907044
+    },
+    "flutter/assets/unpinned.svg": {
+      "mtime_ms": 1797671907044
+    },
+    "flutter/assets/voice_call.svg": {
+      "mtime_ms": 1797671907046
+    },
+    "flutter/assets/voice_call_waiting.svg": {
+      "mtime_ms": 1797671907048
+    },
+    "flutter/assets/win.svg": {
+      "mtime_ms": 1797671907048
+    },
+    "flutter/build_android.sh": {
+      "mtime_ms": 1797671907048
+    },
+    "flutter/build_android_deps.sh": {
+      "mtime_ms": 1797671907052
+    },
+    "flutter/build_fdroid.sh": {
+      "mtime_ms": 1797671907052
+    },
+    "flutter/build_ios.sh": {
+      "mtime_ms": 1797671907056
+    },
+    "flutter/ios/.gitignore": {
+      "mtime_ms": 1797671684784
+    },
+    "flutter/ios/Flutter/AppFrameworkInfo.plist": {
+      "mtime_ms": 1797671684789
+    },
+    "flutter/ios/Flutter/Debug.xcconfig": {
+      "mtime_ms": 1797671684789
+    },
+    "flutter/ios/Flutter/Release.xcconfig": {
+      "mtime_ms": 1797671684791
+    },
+    "flutter/ios/Podfile": {
+      "mtime_ms": 1797671684793
+    },
+    "flutter/ios/Podfile.lock": {
+      "mtime_ms": 1797671684794
+    },
+    "flutter/ios/Runner.xcodeproj/project.pbxproj": {
+      "mtime_ms": 1797671684794
+    },
+    "flutter/ios/Runner.xcodeproj/project.xcworkspace/contents.xcworkspacedata": {
+      "mtime_ms": 1797671684794
+    },
+    "flutter/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist": {
+      "mtime_ms": 1797671684797
+    },
+    "flutter/ios/Runner.xcodeproj/project.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings": {
+      "mtime_ms": 1797671684797
+    },
+    "flutter/ios/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme": {
+      "mtime_ms": 1797671684801
+    },
+    "flutter/ios/Runner.xcworkspace/contents.xcworkspacedata": {
+      "mtime_ms": 1797671684801
+    },
+    "flutter/ios/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist": {
+      "mtime_ms": 1797671684804
+    },
+    "flutter/ios/Runner.xcworkspace/xcshareddata/WorkspaceSettings.xcsettings": {
+      "mtime_ms": 1797671684806
+    },
+    "flutter/ios/Runner/AppDelegate.swift": {
+      "mtime_ms": 1797671684808
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Contents.json": {
+      "mtime_ms": 1797671684808
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png": {
+      "mtime_ms": 1797671907056
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@1x.png": {
+      "mtime_ms": 1797671907060
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@2x.png": {
+      "mtime_ms": 1797671907063
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-20x20@3x.png": {
+      "mtime_ms": 1797671907065
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@1x.png": {
+      "mtime_ms": 1797671907065
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@2x.png": {
+      "mtime_ms": 1797671907065
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-29x29@3x.png": {
+      "mtime_ms": 1797671907069
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@1x.png": {
+      "mtime_ms": 1797671907071
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@2x.png": {
+      "mtime_ms": 1797671907073
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-40x40@3x.png": {
+      "mtime_ms": 1797671907074
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@2x.png": {
+      "mtime_ms": 1797671907074
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-60x60@3x.png": {
+      "mtime_ms": 1797671907074
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@1x.png": {
+      "mtime_ms": 1797671907078
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-76x76@2x.png": {
+      "mtime_ms": 1797671907078
+    },
+    "flutter/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-83.5x83.5@2x.png": {
+      "mtime_ms": 1797671907080
+    },
+    "flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/Contents.json": {
+      "mtime_ms": 1797671684828
+    },
+    "flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage.png": {
+      "mtime_ms": 1797671907082
+    },
+    "flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@2x.png": {
+      "mtime_ms": 1797671907082
+    },
+    "flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/LaunchImage@3x.png": {
+      "mtime_ms": 1797671907084
+    },
+    "flutter/ios/Runner/Assets.xcassets/LaunchImage.imageset/README.md": {
+      "mtime_ms": 1797671684832
+    },
+    "flutter/ios/Runner/Base.lproj/LaunchScreen.storyboard": {
+      "mtime_ms": 1797671684834
+    },
+    "flutter/ios/Runner/Base.lproj/Main.storyboard": {
+      "mtime_ms": 1797671684837
+    },
+    "flutter/ios/Runner/Info.plist": {
+      "mtime_ms": 1797671684840
+    },
+    "flutter/ios/Runner/Runner-Bridging-Header.h": {
+      "mtime_ms": 1797671684840
+    },
+    "flutter/ios/Runner/Runner.entitlements": {
+      "mtime_ms": 1797671684841
+    },
+    "flutter/ios/Runner/SceneDelegate.swift": {
+      "mtime_ms": 1797671684842
+    },
+    "flutter/ios/exportOptions.plist": {
+      "mtime_ms": 1797671684842
+    },
+    "flutter/ios_arm64.sh": {
+      "mtime_ms": 1797671907086
+    },
+    "flutter/ios_x64.sh": {
+      "mtime_ms": 1797671907089
+    },
+    "flutter/lib/common.dart": {
+      "mtime_ms": 1797671684848
+    },
+    "flutter/lib/common/formatter/id_formatter.dart": {
+      "mtime_ms": 1797671684850
+    },
+    "flutter/lib/common/hbbs/hbbs.dart": {
+      "mtime_ms": 1797671684850
+    },
+    "flutter/lib/common/shared_state.dart": {
+      "mtime_ms": 1797671684855
+    },
+    "flutter/lib/common/widgets/address_book.dart": {
+      "mtime_ms": 1797671684856
+    },
+    "flutter/lib/common/widgets/animated_rotation_widget.dart": {
+      "mtime_ms": 1797671684859
+    },
+    "flutter/lib/common/widgets/api_server_warning.dart": {
+      "mtime_ms": 1797671684859
+    },
+    "flutter/lib/common/widgets/audio_input.dart": {
+      "mtime_ms": 1797671684861
+    },
+    "flutter/lib/common/widgets/autocomplete.dart": {
+      "mtime_ms": 1797671684861
+    },
+    "flutter/lib/common/widgets/chat_page.dart": {
+      "mtime_ms": 1797671684861
+    },
+    "flutter/lib/common/widgets/connection_page_title.dart": {
+      "mtime_ms": 1797671684861
+    },
+    "flutter/lib/common/widgets/custom_password.dart": {
+      "mtime_ms": 1797671684864
+    },
+    "flutter/lib/common/widgets/custom_scale_base.dart": {
+      "mtime_ms": 1797671684864
+    },
+    "flutter/lib/common/widgets/dialog.dart": {
+      "mtime_ms": 1797671684869
+    },
+    "flutter/lib/common/widgets/gestures.dart": {
+      "mtime_ms": 1797671684869
+    },
+    "flutter/lib/common/widgets/keyboard_shortcuts/display.dart": {
+      "mtime_ms": 1797671684873
+    },
+    "flutter/lib/common/widgets/keyboard_shortcuts/page_body.dart": {
+      "mtime_ms": 1797671684874
+    },
+    "flutter/lib/common/widgets/keyboard_shortcuts/recording_dialog.dart": {
+      "mtime_ms": 1797671684874
+    },
+    "flutter/lib/common/widgets/keyboard_shortcuts/shortcut_actions.dart": {
+      "mtime_ms": 1797671684874
+    },
+    "flutter/lib/common/widgets/keyboard_shortcuts/shortcut_constants.dart": {
+      "mtime_ms": 1797671684877
+    },
+    "flutter/lib/common/widgets/keyboard_shortcuts/shortcut_utils.dart": {
+      "mtime_ms": 1797671684877
+    },
+    "flutter/lib/common/widgets/login.dart": {
+      "mtime_ms": 1797671684880
+    },
+    "flutter/lib/common/widgets/my_group.dart": {
+      "mtime_ms": 1797671684880
+    },
+    "flutter/lib/common/widgets/oidc_auth_status.dart": {
+      "mtime_ms": 1797671684882
+    },
+    "flutter/lib/common/widgets/overlay.dart": {
+      "mtime_ms": 1797671684884
+    },
+    "flutter/lib/common/widgets/peer_card.dart": {
+      "mtime_ms": 1797671684884
+    },
+    "flutter/lib/common/widgets/peer_tab_page.dart": {
+      "mtime_ms": 1797671684887
+    },
+    "flutter/lib/common/widgets/peers_view.dart": {
+      "mtime_ms": 1797671684889
+    },
+    "flutter/lib/common/widgets/remote_input.dart": {
+      "mtime_ms": 1797671684891
+    },
+    "flutter/lib/common/widgets/resizable_side_panel.dart": {
+      "mtime_ms": 1797671684891
+    },
+    "flutter/lib/common/widgets/setting_widgets.dart": {
+      "mtime_ms": 1797671684891
+    },
+    "flutter/lib/common/widgets/toolbar.dart": {
+      "mtime_ms": 1797671684894
+    },
+    "flutter/lib/consts.dart": {
+      "mtime_ms": 1797671684896
+    },
+    "flutter/lib/desktop/pages/connection_page.dart": {
+      "mtime_ms": 1797671684897
+    },
+    "flutter/lib/desktop/pages/desktop_home_page.dart": {
+      "mtime_ms": 1797671684897
+    },
+    "flutter/lib/desktop/pages/desktop_keyboard_shortcuts_page.dart": {
+      "mtime_ms": 1797671684900
+    },
+    "flutter/lib/desktop/pages/desktop_setting_page.dart": {
+      "mtime_ms": 1797671684900
+    },
+    "flutter/lib/desktop/pages/desktop_tab_page.dart": {
+      "mtime_ms": 1797671684900
+    },
+    "flutter/lib/desktop/pages/file_manager_page.dart": {
+      "mtime_ms": 1797671684905
+    },
+    "flutter/lib/desktop/pages/file_manager_tab_page.dart": {
+      "mtime_ms": 1797671684905
+    },
+    "flutter/lib/desktop/pages/install_page.dart": {
+      "mtime_ms": 1797671684908
+    },
+    "flutter/lib/desktop/pages/macos_full_screen_focus_recovery.dart": {
+      "mtime_ms": 1797671684909
+    },
+    "flutter/lib/desktop/pages/port_forward_page.dart": {
+      "mtime_ms": 1797671684909
+    },
+    "flutter/lib/desktop/pages/port_forward_tab_page.dart": {
+      "mtime_ms": 1797671684909
+    },
+    "flutter/lib/desktop/pages/remote_page.dart": {
+      "mtime_ms": 1797671684913
+    },
+    "flutter/lib/desktop/pages/remote_tab_page.dart": {
+      "mtime_ms": 1797671684914
+    },
+    "flutter/lib/desktop/pages/server_page.dart": {
+      "mtime_ms": 1797671684914
+    },
+    "flutter/lib/desktop/pages/terminal_connection_manager.dart": {
+      "mtime_ms": 1797671684917
+    },
+    "flutter/lib/desktop/pages/terminal_page.dart": {
+      "mtime_ms": 1797671684919
+    },
+    "flutter/lib/desktop/pages/terminal_tab_page.dart": {
+      "mtime_ms": 1797671684922
+    },
+    "flutter/lib/desktop/pages/view_camera_page.dart": {
+      "mtime_ms": 1797671684922
+    },
+    "flutter/lib/desktop/pages/view_camera_tab_page.dart": {
+      "mtime_ms": 1797671684924
+    },
+    "flutter/lib/desktop/screen/desktop_file_transfer_screen.dart": {
+      "mtime_ms": 1797671684926
+    },
+    "flutter/lib/desktop/screen/desktop_port_forward_screen.dart": {
+      "mtime_ms": 1797671684926
+    },
+    "flutter/lib/desktop/screen/desktop_remote_screen.dart": {
+      "mtime_ms": 1797671684926
+    },
+    "flutter/lib/desktop/screen/desktop_terminal_screen.dart": {
+      "mtime_ms": 1797671684926
+    },
+    "flutter/lib/desktop/screen/desktop_view_camera_screen.dart": {
+      "mtime_ms": 1797671684930
+    },
+    "flutter/lib/desktop/widgets/button.dart": {
+      "mtime_ms": 1797671684930
+    },
+    "flutter/lib/desktop/widgets/dragable_divider.dart": {
+      "mtime_ms": 1797671684930
+    },
+    "flutter/lib/desktop/widgets/install_directory_confirmation.dart": {
+      "mtime_ms": 1797671684935
+    },
+    "flutter/lib/desktop/widgets/kb_layout_type_chooser.dart": {
+      "mtime_ms": 1797671684935
+    },
+    "flutter/lib/desktop/widgets/list_search_action_listener.dart": {
+      "mtime_ms": 1797671684939
+    },
+    "flutter/lib/desktop/widgets/material_mod_popup_menu.dart": {
+      "mtime_ms": 1797671684939
+    },
+    "flutter/lib/desktop/widgets/menu_button.dart": {
+      "mtime_ms": 1797671684939
+    },
+    "flutter/lib/desktop/widgets/popup_menu.dart": {
+      "mtime_ms": 1797671684942
+    },
+    "flutter/lib/desktop/widgets/refresh_wrapper.dart": {
+      "mtime_ms": 1797671684944
+    },
+    "flutter/lib/desktop/widgets/remote_toolbar.dart": {
+      "mtime_ms": 1797671684944
+    },
+    "flutter/lib/desktop/widgets/tabbar_widget.dart": {
+      "mtime_ms": 1797671684947
+    },
+    "flutter/lib/desktop/widgets/titlebar_widget.dart": {
+      "mtime_ms": 1797671684947
+    },
+    "flutter/lib/desktop/widgets/update_progress.dart": {
+      "mtime_ms": 1797671684948
+    },
+    "flutter/lib/desktop/widgets/windows_cm_window_position.dart": {
+      "mtime_ms": 1797671684948
+    },
+    "flutter/lib/main.dart": {
+      "mtime_ms": 1797671684952
+    },
+    "flutter/lib/mobile/pages/connection_page.dart": {
+      "mtime_ms": 1797671684954
+    },
+    "flutter/lib/mobile/pages/file_manager_page.dart": {
+      "mtime_ms": 1797671684954
+    },
+    "flutter/lib/mobile/pages/home_page.dart": {
+      "mtime_ms": 1797671684957
+    },
+    "flutter/lib/mobile/pages/mobile_keyboard_shortcuts_page.dart": {
+      "mtime_ms": 1797671684957
+    },
+    "flutter/lib/mobile/pages/remote_page.dart": {
+      "mtime_ms": 1797671684957
+    },
+    "flutter/lib/mobile/pages/scan_page.dart": {
+      "mtime_ms": 1797671684961
+    },
+    "flutter/lib/mobile/pages/server_page.dart": {
+      "mtime_ms": 1797671684961
+    },
+    "flutter/lib/mobile/pages/settings_page.dart": {
+      "mtime_ms": 1797671684962
+    },
+    "flutter/lib/mobile/pages/terminal_page.dart": {
+      "mtime_ms": 1797671684964
+    },
+    "flutter/lib/mobile/pages/view_camera_page.dart": {
+      "mtime_ms": 1797671684966
+    },
+    "flutter/lib/mobile/terminal_keyboard_utils.dart": {
+      "mtime_ms": 1797671684966
+    },
+    "flutter/lib/mobile/widgets/android_file_transfer_setup.dart": {
+      "mtime_ms": 1797671684970
+    },
+    "flutter/lib/mobile/widgets/custom_scale_widget.dart": {
+      "mtime_ms": 1797671684971
+    },
+    "flutter/lib/mobile/widgets/deploy_dialog.dart": {
+      "mtime_ms": 1797671684971
+    },
+    "flutter/lib/mobile/widgets/dialog.dart": {
+      "mtime_ms": 1797671684974
+    },
+    "flutter/lib/mobile/widgets/floating_mouse.dart": {
+      "mtime_ms": 1797671684974
+    },
+    "flutter/lib/mobile/widgets/floating_mouse_widgets.dart": {
+      "mtime_ms": 1797671684974
+    },
+    "flutter/lib/mobile/widgets/gesture_help.dart": {
+      "mtime_ms": 1797671684974
+    },
+    "flutter/lib/models/ab_model.dart": {
+      "mtime_ms": 1797671684978
+    },
+    "flutter/lib/models/chat_model.dart": {
+      "mtime_ms": 1797671684978
+    },
+    "flutter/lib/models/cm_file_model.dart": {
+      "mtime_ms": 1797671684978
+    },
+    "flutter/lib/models/desktop_render_texture.dart": {
+      "mtime_ms": 1797671684978
+    },
+    "flutter/lib/models/file_model.dart": {
+      "mtime_ms": 1797671684984
+    },
+    "flutter/lib/models/group_model.dart": {
+      "mtime_ms": 1797671684984
+    },
+    "flutter/lib/models/input_model.dart": {
+      "mtime_ms": 1797671684987
+    },
+    "flutter/lib/models/input_modifier_utils.dart": {
+      "mtime_ms": 1797671684987
+    },
+    "flutter/lib/models/local_flutter_shortcuts.dart": {
+      "mtime_ms": 1797671684987
+    },
+    "flutter/lib/models/model.dart": {
+      "mtime_ms": 1797671684991
+    },
+    "flutter/lib/models/native_model.dart": {
+      "mtime_ms": 1797671684991
+    },
+    "flutter/lib/models/peer_model.dart": {
+      "mtime_ms": 1797671684994
+    },
+    "flutter/lib/models/peer_tab_model.dart": {
+      "mtime_ms": 1797671684996
+    },
+    "flutter/lib/models/platform_model.dart": {
+      "mtime_ms": 1797671684996
+    },
+    "flutter/lib/models/printer_model.dart": {
+      "mtime_ms": 1797671684996
+    },
+    "flutter/lib/models/relative_mouse_model.dart": {
+      "mtime_ms": 1797671684996
+    },
+    "flutter/lib/models/rustdesk_terminal.dart": {
+      "mtime_ms": 1797671685000
+    },
+    "flutter/lib/models/server_model.dart": {
+      "mtime_ms": 1797671685000
+    },
+    "flutter/lib/models/shortcut_model.dart": {
+      "mtime_ms": 1797671685000
+    },
+    "flutter/lib/models/state_model.dart": {
+      "mtime_ms": 1797671685005
+    },
+    "flutter/lib/models/terminal_clipboard_writer.dart": {
+      "mtime_ms": 1797671685005
+    },
+    "flutter/lib/models/terminal_clipboard_writer_web.dart": {
+      "mtime_ms": 1797671685005
+    },
+    "flutter/lib/models/terminal_copy_shortcut.dart": {
+      "mtime_ms": 1797671685009
+    },
+    "flutter/lib/models/terminal_model.dart": {
+      "mtime_ms": 1797671685009
+    },
+    "flutter/lib/models/terminal_mouse_drag_reporter.dart": {
+      "mtime_ms": 1797671685009
+    },
+    "flutter/lib/models/terminal_mouse_handler.dart": {
+      "mtime_ms": 1797671685009
+    },
+    "flutter/lib/models/terminal_mouse_handler_input.dart": {
+      "mtime_ms": 1797671685009
+    },
+    "flutter/lib/models/terminal_scroll_controller.dart": {
+      "mtime_ms": 1797671685013
+    },
+    "flutter/lib/models/terminal_web_clipboard_gesture.dart": {
+      "mtime_ms": 1797671685014
+    },
+    "flutter/lib/models/user_model.dart": {
+      "mtime_ms": 1797671685014
+    },
+    "flutter/lib/models/web_model.dart": {
+      "mtime_ms": 1797671685018
+    },
+    "flutter/lib/models/web_video_frame_queue.dart": {
+      "mtime_ms": 1797671685018
+    },
+    "flutter/lib/models/wheel_notch_accumulator.dart": {
+      "mtime_ms": 1797671685021
+    },
+    "flutter/lib/models/wheel_page_scroll.dart": {
+      "mtime_ms": 1797671685022
+    },
+    "flutter/lib/native/common.dart": {
+      "mtime_ms": 1797671685024
+    },
+    "flutter/lib/native/custom_cursor.dart": {
+      "mtime_ms": 1797671685024
+    },
+    "flutter/lib/native/win32.dart": {
+      "mtime_ms": 1797671685024
+    },
+    "flutter/lib/utils/android_documents.dart": {
+      "mtime_ms": 1797671685026
+    },
+    "flutter/lib/utils/download_paths.dart": {
+      "mtime_ms": 1797671685026
+    },
+    "flutter/lib/utils/event_loop.dart": {
+      "mtime_ms": 1797671685026
+    },
+    "flutter/lib/utils/http_service.dart": {
+      "mtime_ms": 1797671685029
+    },
+    "flutter/lib/utils/image.dart": {
+      "mtime_ms": 1797671685029
+    },
+    "flutter/lib/utils/multi_window_manager.dart": {
+      "mtime_ms": 1797671685030
+    },
+    "flutter/lib/utils/platform_channel.dart": {
+      "mtime_ms": 1797671685030
+    },
+    "flutter/lib/utils/relative_mouse_accumulator.dart": {
+      "mtime_ms": 1797671685030
+    },
+    "flutter/lib/utils/scale.dart": {
+      "mtime_ms": 1797671685035
+    },
+    "flutter/lib/web/bridge.dart": {
+      "mtime_ms": 1797671685037
+    },
+    "flutter/lib/web/common.dart": {
+      "mtime_ms": 1797671685039
+    },
+    "flutter/lib/web/custom_cursor.dart": {
+      "mtime_ms": 1797671685039
+    },
+    "flutter/lib/web/dummy.dart": {
+      "mtime_ms": 1797671685039
+    },
+    "flutter/lib/web/settings_page.dart": {
+      "mtime_ms": 1797671685042
+    },
+    "flutter/lib/web/terminal_font.dart": {
+      "mtime_ms": 1797671685042
+    },
+    "flutter/lib/web/texture_rgba_renderer.dart": {
+      "mtime_ms": 1797671685042
+    },
+    "flutter/lib/web/web_unique.dart": {
+      "mtime_ms": 1797671685044
+    },
+    "flutter/lib/web/win32.dart": {
+      "mtime_ms": 1797671685044
+    },
+    "flutter/linux/.gitignore": {
+      "mtime_ms": 1797671685046
+    },
+    "flutter/linux/CMakeLists.txt": {
+      "mtime_ms": 1797671685046
+    },
+    "flutter/linux/bump_mouse.cc": {
+      "mtime_ms": 1797671685048
+    },
+    "flutter/linux/bump_mouse.h": {
+      "mtime_ms": 1797671685048
+    },
+    "flutter/linux/bump_mouse_x11.cc": {
+      "mtime_ms": 1797671685048
+    },
+    "flutter/linux/bump_mouse_x11.h": {
+      "mtime_ms": 1797671685052
+    },
+    "flutter/linux/flutter/CMakeLists.txt": {
+      "mtime_ms": 1797671685052
+    },
+    "flutter/linux/main.cc": {
+      "mtime_ms": 1797671685055
+    },
+    "flutter/linux/my_application.cc": {
+      "mtime_ms": 1797671685057
+    },
+    "flutter/linux/my_application.h": {
+      "mtime_ms": 1797671685057
+    },
+    "flutter/linux/wayland_shortcuts_inhibit.cc": {
+      "mtime_ms": 1797671685057
+    },
+    "flutter/linux/wayland_shortcuts_inhibit.h": {
+      "mtime_ms": 1797671685057
+    },
+    "flutter/macos/.gitignore": {
+      "mtime_ms": 1797671685057
+    },
+    "flutter/macos/Flutter/Flutter-Debug.xcconfig": {
+      "mtime_ms": 1797671685061
+    },
+    "flutter/macos/Flutter/Flutter-Release.xcconfig": {
+      "mtime_ms": 1797671685061
+    },
+    "flutter/macos/Podfile": {
+      "mtime_ms": 1797671685063
+    },
+    "flutter/macos/Podfile.lock": {
+      "mtime_ms": 1797671685063
+    },
+    "flutter/macos/Runner.xcodeproj/project.pbxproj": {
+      "mtime_ms": 1797671685065
+    },
+    "flutter/macos/Runner.xcodeproj/project.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist": {
+      "mtime_ms": 1797671685065
+    },
+    "flutter/macos/Runner.xcodeproj/xcshareddata/xcschemes/Runner.xcscheme": {
+      "mtime_ms": 1797671685065
+    },
+    "flutter/macos/Runner.xcworkspace/contents.xcworkspacedata": {
+      "mtime_ms": 1797671685071
+    },
+    "flutter/macos/Runner.xcworkspace/xcshareddata/IDEWorkspaceChecks.plist": {
+      "mtime_ms": 1797671685071
+    },
+    "flutter/macos/Runner/AppDelegate.swift": {
+      "mtime_ms": 1797671685074
+    },
+    "flutter/macos/Runner/AppIcon.icns": {
+      "mtime_ms": 1797671685074
+    },
+    "flutter/macos/Runner/Base.lproj/MainMenu.xib": {
+      "mtime_ms": 1797671685074
+    },
+    "flutter/macos/Runner/Configs/AppInfo.xcconfig": {
+      "mtime_ms": 1797671685074
+    },
+    "flutter/macos/Runner/Configs/Debug.xcconfig": {
+      "mtime_ms": 1797671685074
+    },
+    "flutter/macos/Runner/Configs/Release.xcconfig": {
+      "mtime_ms": 1797671685078
+    },
+    "flutter/macos/Runner/Configs/Warnings.xcconfig": {
+      "mtime_ms": 1797671685079
+    },
+    "flutter/macos/Runner/DebugProfile.entitlements": {
+      "mtime_ms": 1797671685080
+    },
+    "flutter/macos/Runner/Info.plist": {
+      "mtime_ms": 1797671685080
+    },
+    "flutter/macos/Runner/MainFlutterWindow.swift": {
+      "mtime_ms": 1797671685082
+    },
+    "flutter/macos/Runner/Release.entitlements": {
+      "mtime_ms": 1797671685084
+    },
+    "flutter/ndk_arm.sh": {
+      "mtime_ms": 1797671907089
+    },
+    "flutter/ndk_arm64.sh": {
+      "mtime_ms": 1797671907091
+    },
+    "flutter/ndk_x64.sh": {
+      "mtime_ms": 1797671907091
+    },
+    "flutter/ndk_x86.sh": {
+      "mtime_ms": 1797671907091
+    },
+    "flutter/pubspec.lock": {
+      "mtime_ms": 1797671685091
+    },
+    "flutter/pubspec.yaml": {
+      "mtime_ms": 1797671685091
+    },
+    "flutter/run.sh": {
+      "mtime_ms": 1797671907091
+    },
+    "flutter/test/account_password_login_test.dart": {
+      "mtime_ms": 1797671685091
+    },
+    "flutter/test/android_file_transfer_setup_test.dart": {
+      "mtime_ms": 1797671685095
+    },
+    "flutter/test/api_server_warning_test.dart": {
+      "mtime_ms": 1797671685095
+    },
+    "flutter/test/autocomplete_peer_merge_test.dart": {
+      "mtime_ms": 1797671685095
+    },
+    "flutter/test/cm_demo.dart": {
+      "mtime_ms": 1797671685099
+    },
+    "flutter/test/cm_tab_dropdown_test.dart": {
+      "mtime_ms": 1797671685099
+    },
+    "flutter/test/cursor_default_test.dart": {
+      "mtime_ms": 1797671685102
+    },
+    "flutter/test/cursor_replay_test.dart": {
+      "mtime_ms": 1797671685104
+    },
+    "flutter/test/cursor_size_test.dart": {
+      "mtime_ms": 1797671685105
+    },
+    "flutter/test/dialog_text_field_focus_test.dart": {
+      "mtime_ms": 1797671685105
+    },
+    "flutter/test/download_path_test.dart": {
+      "mtime_ms": 1797671685105
+    },
+    "flutter/test/file_manager_bottom_sheet_test.dart": {
+      "mtime_ms": 1797671685105
+    },
+    "flutter/test/file_manager_navigation_keys_test.dart": {
+      "mtime_ms": 1797671685105
+    },
+    "flutter/test/file_model_test.dart": {
+      "mtime_ms": 1797671685109
+    },
+    "flutter/test/fixtures/default_keyboard_shortcuts.json": {
+      "mtime_ms": 1797671685109
+    },
+    "flutter/test/fixtures/key_up_shortcut_actions.json": {
+      "mtime_ms": 1797671685111
+    },
+    "flutter/test/fixtures/shortcut_key_usb_hid.json": {
+      "mtime_ms": 1797671685111
+    },
+    "flutter/test/fixtures/supported_shortcut_keys.json": {
+      "mtime_ms": 1797671685113
+    },
+    "flutter/test/floating_mouse_cursor_offset_test.dart": {
+      "mtime_ms": 1797671685113
+    },
+    "flutter/test/floating_mouse_hold_test.dart": {
+      "mtime_ms": 1797671685114
+    },
+    "flutter/test/floating_mouse_safe_area_test.dart": {
+      "mtime_ms": 1797671685114
+    },
+    "flutter/test/id_formatter_test.dart": {
+      "mtime_ms": 1797671685117
+    },
+    "flutter/test/input_modifier_utils_test.dart": {
+      "mtime_ms": 1797671685120
+    },
+    "flutter/test/keyboard_mode_setting_test.dart": {
+      "mtime_ms": 1797671685120
+    },
+    "flutter/test/keyboard_shortcuts_test.dart": {
+      "mtime_ms": 1797671685122
+    },
+    "flutter/test/linux_window_restore_test.dart": {
+      "mtime_ms": 1797671685124
+    },
+    "flutter/test/local_flutter_shortcuts_test.dart": {
+      "mtime_ms": 1797671685124
+    },
+    "flutter/test/macos_main_window_restore_test.dart": {
+      "mtime_ms": 1797671685126
+    },
+    "flutter/test/peer_card_menu_semantics_test.dart": {
+      "mtime_ms": 1797671685126
+    },
+    "flutter/test/peer_window_frame_test.dart": {
+      "mtime_ms": 1797671685126
+    },
+    "flutter/test/popup_menu_hover_test.dart": {
+      "mtime_ms": 1797671685126
+    },
+    "flutter/test/popup_submenu_test.dart": {
+      "mtime_ms": 1797671685130
+    },
+    "flutter/test/quality_monitor_transport_test.dart": {
+      "mtime_ms": 1797671685130
+    },
+    "flutter/test/remote_id_autocomplete_test.dart": {
+      "mtime_ms": 1797671685130
+    },
+    "flutter/test/request_approval_menu_test.dart": {
+      "mtime_ms": 1797671685130
+    },
+    "flutter/test/server_settings_dialog_test.dart": {
+      "mtime_ms": 1797671685134
+    },
+    "flutter/test/shortcut_model_test.dart": {
+      "mtime_ms": 1797671685136
+    },
+    "flutter/test/shortcut_recording_dialog_test.dart": {
+      "mtime_ms": 1797671685136
+    },
+    "flutter/test/terminal_alt_screen_scroll_test.dart": {
+      "mtime_ms": 1797671685136
+    },
+    "flutter/test/terminal_keyboard_utils_test.dart": {
+      "mtime_ms": 1797671685136
+    },
+    "flutter/test/terminal_model_lifecycle_test.dart": {
+      "mtime_ms": 1797671685136
+    },
+    "flutter/test/terminal_mouse_handler_test.dart": {
+      "mtime_ms": 1797671685140
+    },
+    "flutter/test/to_release_raw_keys_test.dart": {
+      "mtime_ms": 1797671685140
+    },
+    "flutter/test/uri_login_method_test.dart": {
+      "mtime_ms": 1797671685142
+    },
+    "flutter/test/waiting_for_image_dialog_test.dart": {
+      "mtime_ms": 1797671685142
+    },
+    "flutter/test/wheel_notch_accumulator_test.dart": {
+      "mtime_ms": 1797671685144
+    },
+    "flutter/test/wheel_page_scroll_test.dart": {
+      "mtime_ms": 1797671685145
+    },
+    "flutter/test/windows_cm_window_position_test.dart": {
+      "mtime_ms": 1797671685145
+    },
+    "flutter/windows/.gitignore": {
+      "mtime_ms": 1797671685145
+    },
+    "flutter/windows/CMakeLists.txt": {
+      "mtime_ms": 1797671685149
+    },
+    "flutter/windows/flutter/CMakeLists.txt": {
+      "mtime_ms": 1797671685150
+    },
+    "flutter/windows/runner/CMakeLists.txt": {
+      "mtime_ms": 1797671685150
+    },
+    "flutter/windows/runner/Runner.rc": {
+      "mtime_ms": 1797671685153
+    },
+    "flutter/windows/runner/flutter_window.cpp": {
+      "mtime_ms": 1797671685154
+    },
+    "flutter/windows/runner/flutter_window.h": {
+      "mtime_ms": 1797671685154
+    },
+    "flutter/windows/runner/main.cpp": {
+      "mtime_ms": 1797671685157
+    },
+    "flutter/windows/runner/resource.h": {
+      "mtime_ms": 1797671685158
+    },
+    "flutter/windows/runner/resources/app_icon.ico": {
+      "mtime_ms": 1797671685158
+    },
+    "flutter/windows/runner/runner.exe.manifest": {
+      "mtime_ms": 1797671685158
+    },
+    "flutter/windows/runner/service_control.h": {
+      "mtime_ms": 1797671685161
+    },
+    "flutter/windows/runner/utils.cpp": {
+      "mtime_ms": 1797671685161
+    },
+    "flutter/windows/runner/utils.h": {
+      "mtime_ms": 1797671685161
+    },
+    "flutter/windows/runner/win32_desktop.cpp": {
+      "mtime_ms": 1797671685164
+    },
+    "flutter/windows/runner/win32_desktop.h": {
+      "mtime_ms": 1797671685166
+    },
+    "flutter/windows/runner/win32_window.cpp": {
+      "mtime_ms": 1797671685166
+    },
+    "flutter/windows/runner/win32_window.h": {
+      "mtime_ms": 1797671685170
+    },
+    "libs/base/Cargo.toml": {
+      "mtime_ms": 1797671685170
+    },
+    "libs/base/build.rs": {
+      "mtime_ms": 1797671685170
+    },
+    "libs/base/examples/system_message.rs": {
+      "mtime_ms": 1797671685174
+    },
+    "libs/base/protos/message.proto": {
+      "mtime_ms": 1797671685175
+    },
+    "libs/base/src/config/keys.rs": {
+      "mtime_ms": 1797671685175
+    },
+    "libs/base/src/config/mod.rs": {
+      "mtime_ms": 1797671685175
+    },
+    "libs/base/src/fs.rs": {
+      "mtime_ms": 1797671685180
+    },
+    "libs/base/src/fs/android.rs": {
+      "mtime_ms": 1797671685180
+    },
+    "libs/base/src/fs/android_descriptor.rs": {
+      "mtime_ms": 1797671685180
+    },
+    "libs/base/src/fs/android_transfer.rs": {
+      "mtime_ms": 1797671685183
+    },
+    "libs/base/src/fs/download.rs": {
+      "mtime_ms": 1797671685185
+    },
+    "libs/base/src/fs/download_tests.rs": {
+      "mtime_ms": 1797671685187
+    },
+    "libs/base/src/fs/tests/android_tests.rs": {
+      "mtime_ms": 1797671685190
+    },
+    "libs/base/src/fs/tests/android_write_tests.rs": {
+      "mtime_ms": 1797671685191
+    },
+    "libs/base/src/keyboard.rs": {
+      "mtime_ms": 1797671685193
+    },
+    "libs/base/src/lib.rs": {
+      "mtime_ms": 1797671685193
+    },
+    "libs/base/src/platform/linux.rs": {
+      "mtime_ms": 1797671685194
+    },
+    "libs/base/src/platform/linux/wayland_probe.rs": {
+      "mtime_ms": 1797671685194
+    },
+    "libs/base/src/platform/macos.rs": {
+      "mtime_ms": 1797671685194
+    },
+    "libs/base/src/platform/mod.rs": {
+      "mtime_ms": 1797671685197
+    },
+    "libs/base/src/platform/windows.rs": {
+      "mtime_ms": 1797671685198
+    },
+    "libs/base/src/protos/mod.rs": {
+      "mtime_ms": 1797671685198
+    },
+    "libs/clipboard/Cargo.toml": {
+      "mtime_ms": 1797671685201
+    },
+    "libs/clipboard/README.md": {
+      "mtime_ms": 1797671685205
+    },
+    "libs/clipboard/build.rs": {
+      "mtime_ms": 1797671685206
+    },
+    "libs/clipboard/docs/assets/scene3.png": {
+      "mtime_ms": 1797671907096
+    },
+    "libs/clipboard/docs/assets/win_A_B.png": {
+      "mtime_ms": 1797671907101
+    },
+    "libs/clipboard/docs/assets/win_B_A.png": {
+      "mtime_ms": 1797671907109
+    },
+    "libs/clipboard/src/cliprdr.h": {
+      "mtime_ms": 1797671685219
+    },
+    "libs/clipboard/src/context_send.rs": {
+      "mtime_ms": 1797671685223
+    },
+    "libs/clipboard/src/lib.rs": {
+      "mtime_ms": 1797671685224
+    },
+    "libs/clipboard/src/platform/mod.rs": {
+      "mtime_ms": 1797671685224
+    },
+    "libs/clipboard/src/platform/unix/filetype.rs": {
+      "mtime_ms": 1797671685228
+    },
+    "libs/clipboard/src/platform/unix/fuse/cs.rs": {
+      "mtime_ms": 1797671685228
+    },
+    "libs/clipboard/src/platform/unix/fuse/mod.rs": {
+      "mtime_ms": 1797671685228
+    },
+    "libs/clipboard/src/platform/unix/local_file.rs": {
+      "mtime_ms": 1797671685231
+    },
+    "libs/clipboard/src/platform/unix/macos/README.md": {
+      "mtime_ms": 1797671685232
+    },
+    "libs/clipboard/src/platform/unix/macos/item_data_provider.rs": {
+      "mtime_ms": 1797671685234
+    },
+    "libs/clipboard/src/platform/unix/macos/mod.rs": {
+      "mtime_ms": 1797671685237
+    },
+    "libs/clipboard/src/platform/unix/macos/paste-files-macos.png": {
+      "mtime_ms": 1797671907113
+    },
+    "libs/clipboard/src/platform/unix/macos/paste_observer.rs": {
+      "mtime_ms": 1797671685242
+    },
+    "libs/clipboard/src/platform/unix/macos/paste_task.rs": {
+      "mtime_ms": 1797671685242
+    },
+    "libs/clipboard/src/platform/unix/macos/pasteboard_context.rs": {
+      "mtime_ms": 1797671685244
+    },
+    "libs/clipboard/src/platform/unix/mod.rs": {
+      "mtime_ms": 1797671685244
+    },
+    "libs/clipboard/src/platform/unix/serv_files.rs": {
+      "mtime_ms": 1797671685246
+    },
+    "libs/clipboard/src/platform/windows.rs": {
+      "mtime_ms": 1797671685247
+    },
+    "libs/clipboard/src/windows/wf_cliprdr.c": {
+      "mtime_ms": 1797671685250
+    },
+    "libs/enigo/.gitattributes": {
+      "mtime_ms": 1797671685250
+    },
+    "libs/enigo/.github/ISSUE_TEMPLATE/bug_report.md": {
+      "mtime_ms": 1797671685250
+    },
+    "libs/enigo/.github/ISSUE_TEMPLATE/feature_request.md": {
+      "mtime_ms": 1797671685255
+    },
+    "libs/enigo/.github/ISSUE_TEMPLATE/question.md": {
+      "mtime_ms": 1797671685255
+    },
+    "libs/enigo/.gitignore": {
+      "mtime_ms": 1797671685258
+    },
+    "libs/enigo/.travis.yml": {
+      "mtime_ms": 1797671685259
+    },
+    "libs/enigo/.vscode/launch.json": {
+      "mtime_ms": 1797671907114
+    },
+    "libs/enigo/Cargo.toml": {
+      "mtime_ms": 1797671685259
+    },
+    "libs/enigo/LICENSE": {
+      "mtime_ms": 1797671685264
+    },
+    "libs/enigo/README.md": {
+      "mtime_ms": 1797671685264
+    },
+    "libs/enigo/appveyor.yml": {
+      "mtime_ms": 1797671685264
+    },
+    "libs/enigo/build.rs": {
+      "mtime_ms": 1797671685264
+    },
+    "libs/enigo/examples/dsl.rs": {
+      "mtime_ms": 1797671685268
+    },
+    "libs/enigo/examples/key.rs": {
+      "mtime_ms": 1797671685268
+    },
+    "libs/enigo/examples/keyboard.rs": {
+      "mtime_ms": 1797671685268
+    },
+    "libs/enigo/examples/mouse.rs": {
+      "mtime_ms": 1797671685272
+    },
+    "libs/enigo/examples/timer.rs": {
+      "mtime_ms": 1797671685272
+    },
+    "libs/enigo/rustfmt.toml": {
+      "mtime_ms": 1797671685274
+    },
+    "libs/enigo/src/dsl.rs": {
+      "mtime_ms": 1797671685274
+    },
+    "libs/enigo/src/lib.rs": {
+      "mtime_ms": 1797671685277
+    },
+    "libs/enigo/src/linux/mod.rs": {
+      "mtime_ms": 1797671685277
+    },
+    "libs/enigo/src/linux/nix_impl.rs": {
+      "mtime_ms": 1797671685280
+    },
+    "libs/enigo/src/linux/xdo.rs": {
+      "mtime_ms": 1797671685282
+    },
+    "libs/enigo/src/macos/keycodes.rs": {
+      "mtime_ms": 1797671685284
+    },
+    "libs/enigo/src/macos/macos_impl.rs": {
+      "mtime_ms": 1797671685288
+    },
+    "libs/enigo/src/macos/mod.rs": {
+      "mtime_ms": 1797671685288
+    },
+    "libs/enigo/src/win/keycodes.rs": {
+      "mtime_ms": 1797671685290
+    },
+    "libs/enigo/src/win/mod.rs": {
+      "mtime_ms": 1797671685290
+    },
+    "libs/enigo/src/win/win_impl.rs": {
+      "mtime_ms": 1797671685290
+    },
+    "libs/hbb_common/.gitignore": {
+      "mtime_ms": 1797671710271
+    },
+    "libs/hbb_common/Cargo.toml": {
+      "mtime_ms": 1797671710271
+    },
+    "libs/hbb_common/build.rs": {
+      "mtime_ms": 1797671710271
+    },
+    "libs/hbb_common/examples/config.rs": {
+      "mtime_ms": 1797671710274
+    },
+    "libs/hbb_common/examples/webrtc.rs": {
+      "mtime_ms": 1797671710274
+    },
+    "libs/hbb_common/examples/webrtc_echo.rs": {
+      "mtime_ms": 1797671710274
+    },
+    "libs/hbb_common/protos/rendezvous.proto": {
+      "mtime_ms": 1797671710278
+    },
+    "libs/hbb_common/src/bytes_codec.rs": {
+      "mtime_ms": 1797671710279
+    },
+    "libs/hbb_common/src/compress.rs": {
+      "mtime_ms": 1797671710279
+    },
+    "libs/hbb_common/src/config.rs": {
+      "mtime_ms": 1797671710282
+    },
+    "libs/hbb_common/src/config/permanent_password.rs": {
+      "mtime_ms": 1797671710287
+    },
+    "libs/hbb_common/src/fingerprint.rs": {
+      "mtime_ms": 1797671710287
+    },
+    "libs/hbb_common/src/lib.rs": {
+      "mtime_ms": 1797671710287
+    },
+    "libs/hbb_common/src/log_throttle.rs": {
+      "mtime_ms": 1797671710291
+    },
+    "libs/hbb_common/src/mem.rs": {
+      "mtime_ms": 1797671710291
+    },
+    "libs/hbb_common/src/password_security.rs": {
+      "mtime_ms": 1797671710292
+    },
+    "libs/hbb_common/src/protos/mod.rs": {
+      "mtime_ms": 1797671710292
+    },
+    "libs/hbb_common/src/proxy.rs": {
+      "mtime_ms": 1797671710294
+    },
+    "libs/hbb_common/src/rx_probe.rs": {
+      "mtime_ms": 1797671710294
+    },
+    "libs/hbb_common/src/sh.rs": {
+      "mtime_ms": 1797671710295
+    },
+    "libs/hbb_common/src/socket_client.rs": {
+      "mtime_ms": 1797671710295
+    },
+    "libs/hbb_common/src/stream.rs": {
+      "mtime_ms": 1797671710295
+    },
+    "libs/hbb_common/src/tcp.rs": {
+      "mtime_ms": 1797671710295
+    },
+    "libs/hbb_common/src/tls.rs": {
+      "mtime_ms": 1797671710295
+    },
+    "libs/hbb_common/src/udp.rs": {
+      "mtime_ms": 1797671710300
+    },
+    "libs/hbb_common/src/verifier.rs": {
+      "mtime_ms": 1797671710303
+    },
+    "libs/hbb_common/src/webrtc.rs": {
+      "mtime_ms": 1797671710305
+    },
+    "libs/hbb_common/src/websocket.rs": {
+      "mtime_ms": 1797671710305
+    },
+    "libs/hbb_common/src/websocket/proxy_tests.rs": {
+      "mtime_ms": 1797671710305
+    },
+    "libs/hbb_common/tests/data/websocket-cert.pem": {
+      "mtime_ms": 1797671710309
+    },
+    "libs/hbb_common/tests/data/websocket-key.pem": {
+      "mtime_ms": 1797671710309
+    },
+    "libs/hbb_common/tests/proxy_transport.rs": {
+      "mtime_ms": 1797671710311
+    },
+    "libs/hbb_common/tests/websocket_proxy.rs": {
+      "mtime_ms": 1797671710311
+    },
+    "libs/libxdo-sys-stub/Cargo.toml": {
+      "mtime_ms": 1797671685296
+    },
+    "libs/libxdo-sys-stub/src/lib.rs": {
+      "mtime_ms": 1797671685296
+    },
+    "libs/portable/.gitignore": {
+      "mtime_ms": 1797671685299
+    },
+    "libs/portable/Cargo.lock": {
+      "mtime_ms": 1797671685299
+    },
+    "libs/portable/Cargo.toml": {
+      "mtime_ms": 1797671685299
+    },
+    "libs/portable/build.rs": {
+      "mtime_ms": 1797671685304
+    },
+    "libs/portable/generate.py": {
+      "mtime_ms": 1797671685304
+    },
+    "libs/portable/requirements.txt": {
+      "mtime_ms": 1797671685308
+    },
+    "libs/portable/src/bin_reader.rs": {
+      "mtime_ms": 1797671685308
+    },
+    "libs/portable/src/main.rs": {
+      "mtime_ms": 1797671685308
+    },
+    "libs/portable/src/res/label.png": {
+      "mtime_ms": 1797671907122
+    },
+    "libs/portable/src/res/spin.gif": {
+      "mtime_ms": 1797671685312
+    },
+    "libs/portable/src/ui.rs": {
+      "mtime_ms": 1797671685314
+    },
+    "libs/remote_printer/Cargo.toml": {
+      "mtime_ms": 1797671685314
+    },
+    "libs/remote_printer/src/lib.rs": {
+      "mtime_ms": 1797671685317
+    },
+    "libs/remote_printer/src/setup/driver.rs": {
+      "mtime_ms": 1797671685321
+    },
+    "libs/remote_printer/src/setup/mod.rs": {
+      "mtime_ms": 1797671685321
+    },
+    "libs/remote_printer/src/setup/port.rs": {
+      "mtime_ms": 1797671685324
+    },
+    "libs/remote_printer/src/setup/printer.rs": {
+      "mtime_ms": 1797671685326
+    },
+    "libs/remote_printer/src/setup/setup.rs": {
+      "mtime_ms": 1797671685326
+    },
+    "libs/scrap/.gitignore": {
+      "mtime_ms": 1797671685328
+    },
+    "libs/scrap/Cargo.toml": {
+      "mtime_ms": 1797671685328
+    },
+    "libs/scrap/README.md": {
+      "mtime_ms": 1797671685330
+    },
+    "libs/scrap/build.rs": {
+      "mtime_ms": 1797671685330
+    },
+    "libs/scrap/examples/benchmark.rs": {
+      "mtime_ms": 1797671685330
+    },
+    "libs/scrap/examples/capture_mag.rs": {
+      "mtime_ms": 1797671685335
+    },
+    "libs/scrap/examples/ffplay.rs": {
+      "mtime_ms": 1797671685336
+    },
+    "libs/scrap/examples/list.rs": {
+      "mtime_ms": 1797671685339
+    },
+    "libs/scrap/examples/record-screen.rs": {
+      "mtime_ms": 1797671685339
+    },
+    "libs/scrap/examples/screenshot.rs": {
+      "mtime_ms": 1797671685339
+    },
+    "libs/scrap/src/android/ffi.rs": {
+      "mtime_ms": 1797671685344
+    },
+    "libs/scrap/src/android/mod.rs": {
+      "mtime_ms": 1797671685344
+    },
+    "libs/scrap/src/bindings/aom_ffi.h": {
+      "mtime_ms": 1797671685344
+    },
+    "libs/scrap/src/bindings/vpx_ffi.h": {
+      "mtime_ms": 1797671685344
+    },
+    "libs/scrap/src/bindings/yuv_ffi.h": {
+      "mtime_ms": 1797671685348
+    },
+    "libs/scrap/src/common/android.rs": {
+      "mtime_ms": 1797671685349
+    },
+    "libs/scrap/src/common/aom.rs": {
+      "mtime_ms": 1797671685349
+    },
+    "libs/scrap/src/common/camera.rs": {
+      "mtime_ms": 1797671685353
+    },
+    "libs/scrap/src/common/codec.rs": {
+      "mtime_ms": 1797671685354
+    },
+    "libs/scrap/src/common/convert.rs": {
+      "mtime_ms": 1797671685358
+    },
+    "libs/scrap/src/common/drm_reader.rs": {
+      "mtime_ms": 1797671685360
+    },
+    "libs/scrap/src/common/drm_render.rs": {
+      "mtime_ms": 1797671685362
+    },
+    "libs/scrap/src/common/drmtap_dl.rs": {
+      "mtime_ms": 1797671685362
+    },
+    "libs/scrap/src/common/dxgi.rs": {
+      "mtime_ms": 1797671685364
+    },
+    "libs/scrap/src/common/hwcodec.rs": {
+      "mtime_ms": 1797671685366
+    },
+    "libs/scrap/src/common/hwcodec/tests.rs": {
+      "mtime_ms": 1797671685366
+    },
+    "libs/scrap/src/common/linux.rs": {
+      "mtime_ms": 1797671685368
+    },
+    "libs/scrap/src/common/mediacodec.rs": {
+      "mtime_ms": 1797671685370
+    },
+    "libs/scrap/src/common/mod.rs": {
+      "mtime_ms": 1797671685370
+    },
+    "libs/scrap/src/common/quartz.rs": {
+      "mtime_ms": 1797671685375
+    },
+    "libs/scrap/src/common/record.rs": {
+      "mtime_ms": 1797671685375
+    },
+    "libs/scrap/src/common/vpx.rs": {
+      "mtime_ms": 1797671685376
+    },
+    "libs/scrap/src/common/vpxcodec.rs": {
+      "mtime_ms": 1797671685376
+    },
+    "libs/scrap/src/common/vram.rs": {
+      "mtime_ms": 1797671685380
+    },
+    "libs/scrap/src/common/vram/repeat_tests.rs": {
+      "mtime_ms": 1797671685380
+    },
+    "libs/scrap/src/common/wayland.rs": {
+      "mtime_ms": 1797671685383
+    },
+    "libs/scrap/src/common/x11.rs": {
+      "mtime_ms": 1797671685384
+    },
+    "libs/scrap/src/dxgi/gdi.rs": {
+      "mtime_ms": 1797671685388
+    },
+    "libs/scrap/src/dxgi/hdr.rs": {
+      "mtime_ms": 1797671685388
+    },
+    "libs/scrap/src/dxgi/mag.rs": {
+      "mtime_ms": 1797671685388
+    },
+    "libs/scrap/src/dxgi/mod.rs": {
+      "mtime_ms": 1797671685394
+    },
+    "libs/scrap/src/lib.rs": {
+      "mtime_ms": 1797671685394
+    },
+    "libs/scrap/src/quartz/capturer.rs": {
+      "mtime_ms": 1797671685397
+    },
+    "libs/scrap/src/quartz/config.rs": {
+      "mtime_ms": 1797671685397
+    },
+    "libs/scrap/src/quartz/display.rs": {
+      "mtime_ms": 1797671685397
+    },
+    "libs/scrap/src/quartz/ffi.rs": {
+      "mtime_ms": 1797671685401
+    },
+    "libs/scrap/src/quartz/frame.rs": {
+      "mtime_ms": 1797671685402
+    },
+    "libs/scrap/src/quartz/mod.rs": {
+      "mtime_ms": 1797671685404
+    },
+    "libs/scrap/src/wayland.rs": {
+      "mtime_ms": 1797671685406
+    },
+    "libs/scrap/src/wayland/README.md": {
+      "mtime_ms": 1797671685406
+    },
+    "libs/scrap/src/wayland/capturable.rs": {
+      "mtime_ms": 1797671685406
+    },
+    "libs/scrap/src/wayland/display.rs": {
+      "mtime_ms": 1797671685409
+    },
+    "libs/scrap/src/wayland/pipewire.rs": {
+      "mtime_ms": 1797671685410
+    },
+    "libs/scrap/src/wayland/remote_desktop_portal.rs": {
+      "mtime_ms": 1797671685410
+    },
+    "libs/scrap/src/wayland/request_portal.rs": {
+      "mtime_ms": 1797671685410
+    },
+    "libs/scrap/src/wayland/screencast_portal.rs": {
+      "mtime_ms": 1797671685410
+    },
+    "libs/scrap/src/x11/capturer.rs": {
+      "mtime_ms": 1797671685415
+    },
+    "libs/scrap/src/x11/display.rs": {
+      "mtime_ms": 1797671685415
+    },
+    "libs/scrap/src/x11/ffi.rs": {
+      "mtime_ms": 1797671685419
+    },
+    "libs/scrap/src/x11/iter.rs": {
+      "mtime_ms": 1797671685419
+    },
+    "libs/scrap/src/x11/mod.rs": {
+      "mtime_ms": 1797671685426
+    },
+    "libs/scrap/src/x11/server.rs": {
+      "mtime_ms": 1797671685426
+    },
+    "libs/virtual_display/Cargo.lock": {
+      "mtime_ms": 1797671685429
+    },
+    "libs/virtual_display/Cargo.toml": {
+      "mtime_ms": 1797671685429
+    },
+    "libs/virtual_display/README.md": {
+      "mtime_ms": 1797671685429
+    },
+    "libs/virtual_display/dylib/Cargo.toml": {
+      "mtime_ms": 1797671685429
+    },
+    "libs/virtual_display/dylib/README.md": {
+      "mtime_ms": 1797671685433
+    },
+    "libs/virtual_display/dylib/build.rs": {
+      "mtime_ms": 1797671685434
+    },
+    "libs/virtual_display/dylib/examples/idd_controller.rs": {
+      "mtime_ms": 1797671685435
+    },
+    "libs/virtual_display/dylib/src/lib.rs": {
+      "mtime_ms": 1797671685438
+    },
+    "libs/virtual_display/dylib/src/win10/IddController.c": {
+      "mtime_ms": 1797671685438
+    },
+    "libs/virtual_display/dylib/src/win10/IddController.h": {
+      "mtime_ms": 1797671685441
+    },
+    "libs/virtual_display/dylib/src/win10/Public.h": {
+      "mtime_ms": 1797671685442
+    },
+    "libs/virtual_display/dylib/src/win10/idd.rs": {
+      "mtime_ms": 1797671685442
+    },
+    "libs/virtual_display/dylib/src/win10/mod.rs": {
+      "mtime_ms": 1797671685444
+    },
+    "libs/virtual_display/examples/virtual_display_1.rs": {
+      "mtime_ms": 1797671685444
+    },
+    "libs/virtual_display/src/lib.rs": {
+      "mtime_ms": 1797671685447
+    },
+    "res/128x128.png": {
+      "mtime_ms": 1797671907125
+    },
+    "res/128x128@2x.png": {
+      "mtime_ms": 1797671907126
+    },
+    "res/32x32.png": {
+      "mtime_ms": 1797671907127
+    },
+    "res/64x64.png": {
+      "mtime_ms": 1797671907127
+    },
+    "res/DEBIAN/postinst": {
+      "mtime_ms": 1797671685456
+    },
+    "res/DEBIAN/postrm": {
+      "mtime_ms": 1797671685458
+    },
+    "res/DEBIAN/preinst": {
+      "mtime_ms": 1797671685458
+    },
+    "res/DEBIAN/prerm": {
+      "mtime_ms": 1797671685460
+    },
+    "res/PKGBUILD": {
+      "mtime_ms": 1797671685460
+    },
+    "res/ab.py": {
+      "mtime_ms": 1797671685460
+    },
+    "res/admin-roles.py": {
+      "mtime_ms": 1797671685460
+    },
+    "res/audits.py": {
+      "mtime_ms": 1797671685465
+    },
+    "res/bump.sh": {
+      "mtime_ms": 1797671685465
+    },
+    "res/control-roles.py": {
+      "mtime_ms": 1797671685466
+    },
+    "res/design.svg": {
+      "mtime_ms": 1797671907127
+    },
+    "res/device-groups.py": {
+      "mtime_ms": 1797671685469
+    },
+    "res/devices.py": {
+      "mtime_ms": 1797671685469
+    },
+    "res/fdroid/patches/0000-flutter-android-x86.patch": {
+      "mtime_ms": 1797671685469
+    },
+    "res/fdroid/patches/0001-x86-no-debuggable.patch": {
+      "mtime_ms": 1797671685475
+    },
+    "res/gen_icon.sh": {
+      "mtime_ms": 1797671685475
+    },
+    "res/icon.ico": {
+      "mtime_ms": 1797671685475
+    },
+    "res/icon.png": {
+      "mtime_ms": 1797671907129
+    },
+    "res/inline-sciter.py": {
+      "mtime_ms": 1797671685479
+    },
+    "res/job.py": {
+      "mtime_ms": 1797671685479
+    },
+    "res/lang.py": {
+      "mtime_ms": 1797671685479
+    },
+    "res/logo-header.svg": {
+      "mtime_ms": 1797671907131
+    },
+    "res/logo.svg": {
+      "mtime_ms": 1797671907131
+    },
+    "res/mac-icon.png": {
+      "mtime_ms": 1797671907135
+    },
+    "res/mac-tray-dark-x2.png": {
+      "mtime_ms": 1797671907137
+    },
+    "res/mac-tray-light-x2.png": {
+      "mtime_ms": 1797671907138
+    },
+    "res/manifest.xml": {
+      "mtime_ms": 1797671685491
+    },
+    "res/msi/.gitignore": {
+      "mtime_ms": 1797671685491
+    },
+    "res/msi/CustomActions/Common.h": {
+      "mtime_ms": 1797671685491
+    },
+    "res/msi/CustomActions/CustomActions.cpp": {
+      "mtime_ms": 1797671685494
+    },
+    "res/msi/CustomActions/CustomActions.def": {
+      "mtime_ms": 1797671685494
+    },
+    "res/msi/CustomActions/CustomActions.vcxproj": {
+      "mtime_ms": 1797671685494
+    },
+    "res/msi/CustomActions/DeviceUtils.cpp": {
+      "mtime_ms": 1797671685494
+    },
+    "res/msi/CustomActions/FirewallRules.cpp": {
+      "mtime_ms": 1797671685494
+    },
+    "res/msi/CustomActions/ReadConfig.cpp": {
+      "mtime_ms": 1797671685494
+    },
+    "res/msi/CustomActions/RemotePrinter.cpp": {
+      "mtime_ms": 1797671685499
+    },
+    "res/msi/CustomActions/ServiceUtils.cpp": {
+      "mtime_ms": 1797671685499
+    },
+    "res/msi/CustomActions/dllmain.cpp": {
+      "mtime_ms": 1797671685499
+    },
+    "res/msi/CustomActions/framework.h": {
+      "mtime_ms": 1797671685504
+    },
+    "res/msi/CustomActions/packages.config": {
+      "mtime_ms": 1797671685504
+    },
+    "res/msi/CustomActions/pch.cpp": {
+      "mtime_ms": 1797671685504
+    },
+    "res/msi/CustomActions/pch.h": {
+      "mtime_ms": 1797671685508
+    },
+    "res/msi/Package/Components/Folders.wxs": {
+      "mtime_ms": 1797671685508
+    },
+    "res/msi/Package/Components/Regs.wxs": {
+      "mtime_ms": 1797671685508
+    },
+    "res/msi/Package/Components/RustDesk.wxs": {
+      "mtime_ms": 1797671685508
+    },
+    "res/msi/Package/Fragments/AddRemoveProperties.wxs": {
+      "mtime_ms": 1797671685512
+    },
+    "res/msi/Package/Fragments/CustomActions.wxs": {
+      "mtime_ms": 1797671685512
+    },
+    "res/msi/Package/Fragments/ShortcutProperties.wxs": {
+      "mtime_ms": 1797671685515
+    },
+    "res/msi/Package/Fragments/Upgrades.wxs": {
+      "mtime_ms": 1797671685516
+    },
+    "res/msi/Package/Includes.wxi": {
+      "mtime_ms": 1797671685517
+    },
+    "res/msi/Package/Language/Package.en-us.wxl": {
+      "mtime_ms": 1797671685517
+    },
+    "res/msi/Package/Language/WixExt_en-us.wxl": {
+      "mtime_ms": 1797671685517
+    },
+    "res/msi/Package/License.rtf": {
+      "mtime_ms": 1797671685521
+    },
+    "res/msi/Package/Package.wixproj": {
+      "mtime_ms": 1797671685524
+    },
+    "res/msi/Package/Package.wxs": {
+      "mtime_ms": 1797671685524
+    },
+    "res/msi/Package/UI/AnotherApp.wxs": {
+      "mtime_ms": 1797671685526
+    },
+    "res/msi/Package/UI/MyInstallDirDlg.wxs": {
+      "mtime_ms": 1797671685526
+    },
+    "res/msi/Package/UI/MyInstallDlg.wxs": {
+      "mtime_ms": 1797671685526
+    },
+    "res/msi/README.md": {
+      "mtime_ms": 1797671685526
+    },
+    "res/msi/msi.sln": {
+      "mtime_ms": 1797671685530
+    },
+    "res/msi/preprocess.py": {
+      "mtime_ms": 1797671685530
+    },
+    "res/osx-dist.sh": {
+      "mtime_ms": 1797671685532
+    },
+    "res/osx_camera_info.plist": {
+      "mtime_ms": 1797671685532
+    },
+    "res/pacman_install": {
+      "mtime_ms": 1797671685535
+    },
+    "res/rpm-flutter-suse.spec": {
+      "mtime_ms": 1797671685535
+    },
+    "res/rpm-flutter.spec": {
+      "mtime_ms": 1797671685539
+    },
+    "res/rpm-suse.spec": {
+      "mtime_ms": 1797671685539
+    },
+    "res/rpm.spec": {
+      "mtime_ms": 1797671685540
+    },
+    "res/rustdesk-banner.svg": {
+      "mtime_ms": 1797671907140
+    },
+    "res/rustdesk-link.desktop": {
+      "mtime_ms": 1797671685543
+    },
+    "res/rustdesk-server-pro-ar.svg": {
+      "mtime_ms": 1797671907140
+    },
+    "res/rustdesk.desktop": {
+      "mtime_ms": 1797671685544
+    },
+    "res/rustdesk.service": {
+      "mtime_ms": 1797671685545
+    },
+    "res/scalable.svg": {
+      "mtime_ms": 1797671907140
+    },
+    "res/strategies.py": {
+      "mtime_ms": 1797671685545
+    },
+    "res/tray-icon.ico": {
+      "mtime_ms": 1797671685548
+    },
+    "res/update/generate_update_metadata.py": {
+      "mtime_ms": 1797671685551
+    },
+    "res/update/test_generate_update_metadata.py": {
+      "mtime_ms": 1797671685551
+    },
+    "res/update/test_macos_update_scripts.py": {
+      "mtime_ms": 1797671685553
+    },
+    "res/update/test_update_metadata_cli.py": {
+      "mtime_ms": 1797671685554
+    },
+    "res/update/update_metadata_policy.py": {
+      "mtime_ms": 1797671685556
+    },
+    "res/update/update_metadata_requirements.txt": {
+      "mtime_ms": 1797671685557
+    },
+    "res/user-groups.py": {
+      "mtime_ms": 1797671685557
+    },
+    "res/users.py": {
+      "mtime_ms": 1797671685557
+    },
+    "res/vcpkg-triplets/arm-neon-android.cmake": {
+      "mtime_ms": 1797671685557
+    },
+    "res/vcpkg-triplets/arm64-android.cmake": {
+      "mtime_ms": 1797671685561
+    },
+    "res/vcpkg-triplets/x64-android.cmake": {
+      "mtime_ms": 1797671685561
+    },
+    "res/vcpkg-triplets/x86-android.cmake": {
+      "mtime_ms": 1797671685561
+    },
+    "res/vcpkg/aom/aom-avx2.diff": {
+      "mtime_ms": 1797671685561
+    },
+    "res/vcpkg/aom/aom-install.diff": {
+      "mtime_ms": 1797671685564
+    },
+    "res/vcpkg/aom/aom-uninitialized-pointer-3.9.1.diff": {
+      "mtime_ms": 1797671685566
+    },
+    "res/vcpkg/aom/aom-uninitialized-pointer.diff": {
+      "mtime_ms": 1797671685566
+    },
+    "res/vcpkg/aom/portfile.cmake": {
+      "mtime_ms": 1797671685566
+    },
+    "res/vcpkg/aom/vcpkg.json": {
+      "mtime_ms": 1797671685570
+    },
+    "res/vcpkg/ffmpeg/0001-create-lib-libraries.patch": {
+      "mtime_ms": 1797671685573
+    },
+    "res/vcpkg/ffmpeg/0002-fix-msvc-link.patch": {
+      "mtime_ms": 1797671685574
+    },
+    "res/vcpkg/ffmpeg/0003-fix-windowsinclude.patch": {
+      "mtime_ms": 1797671685575
+    },
+    "res/vcpkg/ffmpeg/0004-dependencies.patch": {
+      "mtime_ms": 1797671685575
+    },
+    "res/vcpkg/ffmpeg/0005-fix-nasm.patch": {
+      "mtime_ms": 1797671685575
+    },
+    "res/vcpkg/ffmpeg/0007-fix-lib-naming.patch": {
+      "mtime_ms": 1797671685575
+    },
+    "res/vcpkg/ffmpeg/0013-define-WINVER.patch": {
+      "mtime_ms": 1797671685575
+    },
+    "res/vcpkg/ffmpeg/0020-fix-aarch64-libswscale.patch": {
+      "mtime_ms": 1797671685579
+    },
+    "res/vcpkg/ffmpeg/0024-fix-osx-host-c11.patch": {
+      "mtime_ms": 1797671685579
+    },
+    "res/vcpkg/ffmpeg/0040-ffmpeg-add-av_stream_get_first_dts-for-chromium.patch": {
+      "mtime_ms": 1797671685581
+    },
+    "res/vcpkg/ffmpeg/0041-add-const-for-opengl-definition.patch": {
+      "mtime_ms": 1797671685581
+    },
+    "res/vcpkg/ffmpeg/0042-fix-arm64-linux.patch": {
+      "mtime_ms": 1797671685584
+    },
+    "res/vcpkg/ffmpeg/0043-fix-miss-head.patch": {
+      "mtime_ms": 1797671685584
+    },
+    "res/vcpkg/ffmpeg/build.sh.in": {
+      "mtime_ms": 1797671685584
+    },
+    "res/vcpkg/ffmpeg/patch/0001-avcodec-amfenc-add-query_timeout-option-for-h264-hev.patch": {
+      "mtime_ms": 1797671685588
+    },
+    "res/vcpkg/ffmpeg/patch/0002-libavcodec-amfenc-reconfig-when-bitrate-change.patch": {
+      "mtime_ms": 1797671685590
+    },
+    "res/vcpkg/ffmpeg/patch/0004-videotoolbox-changing-bitrate.patch": {
+      "mtime_ms": 1797671685590
+    },
+    "res/vcpkg/ffmpeg/patch/0005-mediacodec-changing-bitrate.patch": {
+      "mtime_ms": 1797671685590
+    },
+    "res/vcpkg/ffmpeg/patch/0006-dlopen-libva.patch": {
+      "mtime_ms": 1797671685593
+    },
+    "res/vcpkg/ffmpeg/patch/0007-fix-linux-configure.patch": {
+      "mtime_ms": 1797671685594
+    },
+    "res/vcpkg/ffmpeg/patch/0008-remove-amf-loop-query.patch": {
+      "mtime_ms": 1797671685594
+    },
+    "res/vcpkg/ffmpeg/patch/0009-fix-nvenc-reconfigure-blur.patch": {
+      "mtime_ms": 1797671685594
+    },
+    "res/vcpkg/ffmpeg/patch/0010.disable-loading-DLLs-from-app-dir.patch": {
+      "mtime_ms": 1797671685597
+    },
+    "res/vcpkg/ffmpeg/patch/0011-android-mediacodec-encode-align-64.patch": {
+      "mtime_ms": 1797671685597
+    },
+    "res/vcpkg/ffmpeg/patch/0012-fix-macos-big-sur-CVBufferCopyAttachments.patch": {
+      "mtime_ms": 1797671685597
+    },
+    "res/vcpkg/ffmpeg/patch/0013-fix-qsv-encode-timeouts.patch": {
+      "mtime_ms": 1797671685601
+    },
+    "res/vcpkg/ffmpeg/patch/0014-fix-qsv-encode-buffer.patch": {
+      "mtime_ms": 1797671685601
+    },
+    "res/vcpkg/ffmpeg/patch/0015-fix-hybrid-mp4-finalization.patch": {
+      "mtime_ms": 1797671685604
+    },
+    "res/vcpkg/ffmpeg/portfile.cmake": {
+      "mtime_ms": 1797671685606
+    },
+    "res/vcpkg/ffmpeg/vcpkg-cmake-wrapper.cmake": {
+      "mtime_ms": 1797671685606
+    },
+    "res/vcpkg/ffmpeg/vcpkg.json": {
+      "mtime_ms": 1797671685606
+    },
+    "res/vcpkg/libvpx/0003-add-uwp-v142-and-v143-support.patch": {
+      "mtime_ms": 1797671685606
+    },
+    "res/vcpkg/libvpx/0004-remove-library-suffixes.patch": {
+      "mtime_ms": 1797671685610
+    },
+    "res/vcpkg/libvpx/portfile.cmake": {
+      "mtime_ms": 1797671685610
+    },
+    "res/vcpkg/libvpx/unofficial-libvpx-config.cmake.in": {
+      "mtime_ms": 1797671685610
+    },
+    "res/vcpkg/libvpx/vcpkg.json": {
+      "mtime_ms": 1797671685610
+    },
+    "res/vcpkg/libvpx/vpx.pc.in": {
+      "mtime_ms": 1797671685610
+    },
+    "res/vcpkg/libyuv/fix-cmakelists.patch": {
+      "mtime_ms": 1797671685615
+    },
+    "res/vcpkg/libyuv/libyuv-config.cmake": {
+      "mtime_ms": 1797671685615
+    },
+    "res/vcpkg/libyuv/portfile.cmake": {
+      "mtime_ms": 1797671685615
+    },
+    "res/vcpkg/libyuv/usage": {
+      "mtime_ms": 1797671685615
+    },
+    "res/vcpkg/libyuv/usage-msvc": {
+      "mtime_ms": 1797671685619
+    },
+    "res/vcpkg/libyuv/vcpkg.json": {
+      "mtime_ms": 1797671685619
+    },
+    "res/vcpkg/mfx-dispatch/0003-upgrade-cmake-3.14.patch": {
+      "mtime_ms": 1797671685622
+    },
+    "res/vcpkg/mfx-dispatch/fix-missing-cstdint-import.patch": {
+      "mtime_ms": 1797671685624
+    },
+    "res/vcpkg/mfx-dispatch/fix-pkgconf.patch": {
+      "mtime_ms": 1797671685624
+    },
+    "res/vcpkg/mfx-dispatch/fix-unresolved-symbol.patch": {
+      "mtime_ms": 1797671685624
+    },
+    "res/vcpkg/mfx-dispatch/portfile.cmake": {
+      "mtime_ms": 1797671685624
+    },
+    "res/vcpkg/mfx-dispatch/vcpkg.json": {
+      "mtime_ms": 1797671685624
+    },
+    "res/vcpkg/opus/fix-pkgconfig-version.patch": {
+      "mtime_ms": 1797671685628
+    },
+    "res/vcpkg/opus/portfile.cmake": {
+      "mtime_ms": 1797671685628
+    },
+    "res/vcpkg/opus/vcpkg.json": {
+      "mtime_ms": 1797671685628
+    },
+    "src/audio_resampler.rs": {
+      "mtime_ms": 1797671685631
+    },
+    "src/audio_resampler/allocation_tests.rs": {
+      "mtime_ms": 1797671685632
+    },
+    "src/audio_resampler/sinc.rs": {
+      "mtime_ms": 1797671685634
+    },
+    "src/audio_resampler/tests.rs": {
+      "mtime_ms": 1797671685635
+    },
+    "src/auth_2fa.rs": {
+      "mtime_ms": 1797671685639
+    },
+    "src/client.rs": {
+      "mtime_ms": 1797671685641
+    },
+    "src/client/audio_playback.rs": {
+      "mtime_ms": 1797671685643
+    },
+    "src/client/audio_playback_recovery.rs": {
+      "mtime_ms": 1797671685643
+    },
+    "src/client/audio_playback_startup.rs": {
+      "mtime_ms": 1797671685644
+    },
+    "src/client/audio_playback_tests.rs": {
+      "mtime_ms": 1797671685644
+    },
+    "src/client/file_trait.rs": {
+      "mtime_ms": 1797671685646
+    },
+    "src/client/helper.rs": {
+      "mtime_ms": 1797671685646
+    },
+    "src/client/io_loop.rs": {
+      "mtime_ms": 1797671685650
+    },
+    "src/client/login_method.rs": {
+      "mtime_ms": 1797671685651
+    },
+    "src/client/screenshot.rs": {
+      "mtime_ms": 1797671685651
+    },
+    "src/client/tests/audio_playback_recovery_tests.rs": {
+      "mtime_ms": 1797671685656
+    },
+    "src/client/tests/audio_state_tests.rs": {
+      "mtime_ms": 1797671685656
+    },
+    "src/client/tests/trusted_devices_tests.rs": {
+      "mtime_ms": 1797671685659
+    },
+    "src/clipboard.rs": {
+      "mtime_ms": 1797671685660
+    },
+    "src/clipboard_file.rs": {
+      "mtime_ms": 1797671685661
+    },
+    "src/common.rs": {
+      "mtime_ms": 1797671685661
+    },
+    "src/core_main.rs": {
+      "mtime_ms": 1797671685664
+    },
+    "src/custom_server.rs": {
+      "mtime_ms": 1797671685664
+    },
+    "src/flutter.rs": {
+      "mtime_ms": 1797671685664
+    },
+    "src/flutter_ffi.rs": {
+      "mtime_ms": 1797671685668
+    },
+    "src/hbbs_http.rs": {
+      "mtime_ms": 1797671685668
+    },
+    "src/hbbs_http/account.rs": {
+      "mtime_ms": 1797671685672
+    },
+    "src/hbbs_http/downloader.rs": {
+      "mtime_ms": 1797671685672
+    },
+    "src/hbbs_http/http_client.rs": {
+      "mtime_ms": 1797671685674
+    },
+    "src/hbbs_http/record_upload.rs": {
+      "mtime_ms": 1797671685676
+    },
+    "src/hbbs_http/sync.rs": {
+      "mtime_ms": 1797671685676
+    },
+    "src/ipc.rs": {
+      "mtime_ms": 1797671685676
+    },
+    "src/ipc/auth.rs": {
+      "mtime_ms": 1797671685676
+    },
+    "src/ipc/config_tests.rs": {
+      "mtime_ms": 1797671685680
+    },
+    "src/ipc/drm.rs": {
+      "mtime_ms": 1797671685680
+    },
+    "src/ipc/fs.rs": {
+      "mtime_ms": 1797671685680
+    },
+    "src/ipc/portable.rs": {
+      "mtime_ms": 1797671685684
+    },
+    "src/ipc/unix_credentials.rs": {
+      "mtime_ms": 1797671685686
+    },
+    "src/ipc/windows.rs": {
+      "mtime_ms": 1797671685686
+    },
+    "src/ipc/windows_tests.rs": {
+      "mtime_ms": 1797671685689
+    },
+    "src/kcp_stream.rs": {
+      "mtime_ms": 1797671685689
+    },
+    "src/keyboard.rs": {
+      "mtime_ms": 1797671685689
+    },
+    "src/keyboard/shortcuts.rs": {
+      "mtime_ms": 1797671685693
+    },
+    "src/lan.rs": {
+      "mtime_ms": 1797671685694
+    },
+    "src/lan/discovery.rs": {
+      "mtime_ms": 1797671685694
+    },
+    "src/lang.rs": {
+      "mtime_ms": 1797671685694
+    },
+    "src/lang/README.md": {
+      "mtime_ms": 1797671685698
+    },
+    "src/lang/ar.rs": {
+      "mtime_ms": 1797671685698
+    },
+    "src/lang/az.rs": {
+      "mtime_ms": 1797671685698
+    },
+    "src/lang/be.rs": {
+      "mtime_ms": 1797671685702
+    },
+    "src/lang/bg.rs": {
+      "mtime_ms": 1797671685704
+    },
+    "src/lang/ca.rs": {
+      "mtime_ms": 1797671685707
+    },
+    "src/lang/cn.rs": {
+      "mtime_ms": 1797671685707
+    },
+    "src/lang/cs.rs": {
+      "mtime_ms": 1797671685707
+    },
+    "src/lang/da.rs": {
+      "mtime_ms": 1797671685711
+    },
+    "src/lang/de.rs": {
+      "mtime_ms": 1797671685711
+    },
+    "src/lang/el.rs": {
+      "mtime_ms": 1797671685714
+    },
+    "src/lang/en.rs": {
+      "mtime_ms": 1797671685715
+    },
+    "src/lang/eo.rs": {
+      "mtime_ms": 1797671685715
+    },
+    "src/lang/es.rs": {
+      "mtime_ms": 1797671685719
+    },
+    "src/lang/et.rs": {
+      "mtime_ms": 1797671685719
+    },
+    "src/lang/eu.rs": {
+      "mtime_ms": 1797671685723
+    },
+    "src/lang/fa.rs": {
+      "mtime_ms": 1797671685723
+    },
+    "src/lang/fi.rs": {
+      "mtime_ms": 1797671685724
+    },
+    "src/lang/fr.rs": {
+      "mtime_ms": 1797671685724
+    },
+    "src/lang/ge.rs": {
+      "mtime_ms": 1797671685724
+    },
+    "src/lang/gl.rs": {
+      "mtime_ms": 1797671685728
+    },
+    "src/lang/gu.rs": {
+      "mtime_ms": 1797671685728
+    },
+    "src/lang/he.rs": {
+      "mtime_ms": 1797671685731
+    },
+    "src/lang/hi.rs": {
+      "mtime_ms": 1797671685732
+    },
+    "src/lang/hr.rs": {
+      "mtime_ms": 1797671685734
+    },
+    "src/lang/hu.rs": {
+      "mtime_ms": 1797671685737
+    },
+    "src/lang/id.rs": {
+      "mtime_ms": 1797671685739
+    },
+    "src/lang/it.rs": {
+      "mtime_ms": 1797671685741
+    },
+    "src/lang/ja.rs": {
+      "mtime_ms": 1797671685741
+    },
+    "src/lang/ko.rs": {
+      "mtime_ms": 1797671685743
+    },
+    "src/lang/kz.rs": {
+      "mtime_ms": 1797671685745
+    },
+    "src/lang/lt.rs": {
+      "mtime_ms": 1797671685745
+    },
+    "src/lang/lv.rs": {
+      "mtime_ms": 1797671685747
+    },
+    "src/lang/ml.rs": {
+      "mtime_ms": 1797671685747
+    },
+    "src/lang/nb.rs": {
+      "mtime_ms": 1797671685750
+    },
+    "src/lang/nl.rs": {
+      "mtime_ms": 1797671685751
+    },
+    "src/lang/pl.rs": {
+      "mtime_ms": 1797671685755
+    },
+    "src/lang/pt_BR.rs": {
+      "mtime_ms": 1797671685755
+    },
+    "src/lang/pt_PT.rs": {
+      "mtime_ms": 1797671685759
+    },
+    "src/lang/ro.rs": {
+      "mtime_ms": 1797671685759
+    },
+    "src/lang/ru.rs": {
+      "mtime_ms": 1797671685759
+    },
+    "src/lang/sc.rs": {
+      "mtime_ms": 1797671685763
+    },
+    "src/lang/sk.rs": {
+      "mtime_ms": 1797671685764
+    },
+    "src/lang/sl.rs": {
+      "mtime_ms": 1797671685767
+    },
+    "src/lang/sq.rs": {
+      "mtime_ms": 1797671685767
+    },
+    "src/lang/sr.rs": {
+      "mtime_ms": 1797671685772
+    },
+    "src/lang/sv.rs": {
+      "mtime_ms": 1797671685772
+    },
+    "src/lang/ta.rs": {
+      "mtime_ms": 1797671685774
+    },
+    "src/lang/template.rs": {
+      "mtime_ms": 1797671685776
+    },
+    "src/lang/th.rs": {
+      "mtime_ms": 1797671685776
+    },
+    "src/lang/tr.rs": {
+      "mtime_ms": 1797671685780
+    },
+    "src/lang/tw.rs": {
+      "mtime_ms": 1797671685780
+    },
+    "src/lang/uk.rs": {
+      "mtime_ms": 1797671685780
+    },
+    "src/lang/ur.rs": {
+      "mtime_ms": 1797671685784
+    },
+    "src/lang/vi.rs": {
+      "mtime_ms": 1797671685784
+    },
+    "src/lib.rs": {
+      "mtime_ms": 1797671685788
+    },
+    "src/main.rs": {
+      "mtime_ms": 1797671685788
+    },
+    "src/manual_update.rs": {
+      "mtime_ms": 1797671685788
+    },
+    "src/naming.rs": {
+      "mtime_ms": 1797671685792
+    },
+    "src/platform/android_ifaddrs.c": {
+      "mtime_ms": 1797671685792
+    },
+    "src/platform/android_log.rs": {
+      "mtime_ms": 1797671685794
+    },
+    "src/platform/delegate.rs": {
+      "mtime_ms": 1797671685794
+    },
+    "src/platform/gtk_sudo.rs": {
+      "mtime_ms": 1797671685794
+    },
+    "src/platform/linux.rs": {
+      "mtime_ms": 1797671685797
+    },
+    "src/platform/linux/terminal.rs": {
+      "mtime_ms": 1797671685797
+    },
+    "src/platform/macos.mm": {
+      "mtime_ms": 1797671685801
+    },
+    "src/platform/macos.rs": {
+      "mtime_ms": 1797671685801
+    },
+    "src/platform/macos/update_temp.rs": {
+      "mtime_ms": 1797671685806
+    },
+    "src/platform/macos/verified_dmg.rs": {
+      "mtime_ms": 1797671685806
+    },
+    "src/platform/macos/verified_dmg_tests.rs": {
+      "mtime_ms": 1797671685806
+    },
+    "src/platform/mobile_wheel.rs": {
+      "mtime_ms": 1797671685810
+    },
+    "src/platform/mod.rs": {
+      "mtime_ms": 1797671685810
+    },
+    "src/platform/privileges_scripts/agent.plist": {
+      "mtime_ms": 1797671685810
+    },
+    "src/platform/privileges_scripts/daemon.plist": {
+      "mtime_ms": 1797671685810
+    },
+    "src/platform/privileges_scripts/install.scpt": {
+      "mtime_ms": 1797671685810
+    },
+    "src/platform/privileges_scripts/uninstall.scpt": {
+      "mtime_ms": 1797671685815
+    },
+    "src/platform/privileges_scripts/update.scpt": {
+      "mtime_ms": 1797671685815
+    },
+    "src/platform/win_device.rs": {
+      "mtime_ms": 1797671685815
+    },
+    "src/platform/windows.cc": {
+      "mtime_ms": 1797671685815
+    },
+    "src/platform/windows.rs": {
+      "mtime_ms": 1797671685819
+    },
+    "src/platform/windows/acl.rs": {
+      "mtime_ms": 1797671685824
+    },
+    "src/platform/windows/installer_files.rs": {
+      "mtime_ms": 1797671685824
+    },
+    "src/platform/windows/installer_files/staging.rs": {
+      "mtime_ms": 1797671685824
+    },
+    "src/platform/windows/installer_handoff.rs": {
+      "mtime_ms": 1797671685828
+    },
+    "src/platform/windows/installer_handoff/directory.rs": {
+      "mtime_ms": 1797671685828
+    },
+    "src/platform/windows/installer_handoff/directory/tests/security.rs": {
+      "mtime_ms": 1797671685831
+    },
+    "src/platform/windows/installer_shell.rs": {
+      "mtime_ms": 1797671685832
+    },
+    "src/platform/windows/keyboard.rs": {
+      "mtime_ms": 1797671685832
+    },
+    "src/platform/windows/msi_registry.rs": {
+      "mtime_ms": 1797671685834
+    },
+    "src/platform/windows/verified_update.rs": {
+      "mtime_ms": 1797671685836
+    },
+    "src/platform/windows/verified_update/file.rs": {
+      "mtime_ms": 1797671685836
+    },
+    "src/platform/windows_delete_test_cert.cc": {
+      "mtime_ms": 1797671685839
+    },
+    "src/port_forward.rs": {
+      "mtime_ms": 1797671685840
+    },
+    "src/port_forward_mux.rs": {
+      "mtime_ms": 1797671685840
+    },
+    "src/privacy_mode.rs": {
+      "mtime_ms": 1797671685843
+    },
+    "src/privacy_mode/macos.rs": {
+      "mtime_ms": 1797671685845
+    },
+    "src/privacy_mode/win_exclude_from_capture.rs": {
+      "mtime_ms": 1797671685845
+    },
+    "src/privacy_mode/win_input.rs": {
+      "mtime_ms": 1797671685845
+    },
+    "src/privacy_mode/win_mag.rs": {
+      "mtime_ms": 1797671685848
+    },
+    "src/privacy_mode/win_topmost_window.rs": {
+      "mtime_ms": 1797671685848
+    },
+    "src/privacy_mode/win_virtual_display.rs": {
+      "mtime_ms": 1797671685850
+    },
+    "src/rendezvous_mediator.rs": {
+      "mtime_ms": 1797671685852
+    },
+    "src/server.rs": {
+      "mtime_ms": 1797671685854
+    },
+    "src/server/audio_service.rs": {
+      "mtime_ms": 1797671685856
+    },
+    "src/server/audio_service/audio_capture.rs": {
+      "mtime_ms": 1797671685858
+    },
+    "src/server/audio_service/audio_capture_encoder.rs": {
+      "mtime_ms": 1797671685858
+    },
+    "src/server/audio_service/audio_capture_encoder_tests.rs": {
+      "mtime_ms": 1797671685858
+    },
+    "src/server/audio_service/audio_capture_error.rs": {
+      "mtime_ms": 1797671685861
+    },
+    "src/server/audio_service/audio_capture_queue.rs": {
+      "mtime_ms": 1797671685861
+    },
+    "src/server/audio_service/audio_capture_queue_tests.rs": {
+      "mtime_ms": 1797671685863
+    },
+    "src/server/clipboard_service.rs": {
+      "mtime_ms": 1797671685864
+    },
+    "src/server/connection.rs": {
+      "mtime_ms": 1797671685867
+    },
+    "src/server/connection/linux_terminal.rs": {
+      "mtime_ms": 1797671685867
+    },
+    "src/server/connection/trusted_devices.rs": {
+      "mtime_ms": 1797671685867
+    },
+    "src/server/dbus.rs": {
+      "mtime_ms": 1797671685871
+    },
+    "src/server/display_service.rs": {
+      "mtime_ms": 1797671685874
+    },
+    "src/server/drm_capturer.rs": {
+      "mtime_ms": 1797671685876
+    },
+    "src/server/drm_cursor_theme.rs": {
+      "mtime_ms": 1797671685876
+    },
+    "src/server/input_service.rs": {
+      "mtime_ms": 1797671685876
+    },
+    "src/server/login_failure_check.rs": {
+      "mtime_ms": 1797671685881
+    },
+    "src/server/port_forward_mux.rs": {
+      "mtime_ms": 1797671685881
+    },
+    "src/server/portable_service.rs": {
+      "mtime_ms": 1797671685884
+    },
+    "src/server/portable_service/mapping.rs": {
+      "mtime_ms": 1797671685885
+    },
+    "src/server/printer_service.rs": {
+      "mtime_ms": 1797671685885
+    },
+    "src/server/rdp_input.rs": {
+      "mtime_ms": 1797671685890
+    },
+    "src/server/service.rs": {
+      "mtime_ms": 1797671685890
+    },
+    "src/server/terminal_helper.rs": {
+      "mtime_ms": 1797671685890
+    },
+    "src/server/terminal_service.rs": {
+      "mtime_ms": 1797671685894
+    },
+    "src/server/uinput.rs": {
+      "mtime_ms": 1797671685894
+    },
+    "src/server/uinput/layout.rs": {
+      "mtime_ms": 1797671685897
+    },
+    "src/server/uinput/layout/cache.rs": {
+      "mtime_ms": 1797671685898
+    },
+    "src/server/uinput/layout/source.rs": {
+      "mtime_ms": 1797671685898
+    },
+    "src/server/uinput/layout/source/ibus.rs": {
+      "mtime_ms": 1797671685898
+    },
+    "src/server/uinput/layout/wayland.rs": {
+      "mtime_ms": 1797671685902
+    },
+    "src/server/uinput/layout/xwayland.rs": {
+      "mtime_ms": 1797671685904
+    },
+    "src/server/uinput/session.rs": {
+      "mtime_ms": 1797671685906
+    },
+    "src/server/video_qos.rs": {
+      "mtime_ms": 1797671685906
+    },
+    "src/server/video_qos/tests/adaptation.rs": {
+      "mtime_ms": 1797671685906
+    },
+    "src/server/video_qos/tests/baseline.rs": {
+      "mtime_ms": 1797671685910
+    },
+    "src/server/video_qos/tests/jitter.rs": {
+      "mtime_ms": 1797671685910
+    },
+    "src/server/video_qos/tests/recovery.rs": {
+      "mtime_ms": 1797671685910
+    },
+    "src/server/video_qos/tests/sim.rs": {
+      "mtime_ms": 1797671685910
+    },
+    "src/server/video_qos/tests/smoke.rs": {
+      "mtime_ms": 1797671685914
+    },
+    "src/server/video_qos/tests/startup.rs": {
+      "mtime_ms": 1797671685915
+    },
+    "src/server/video_service.rs": {
+      "mtime_ms": 1797671685915
+    },
+    "src/server/video_service/static_refresh.rs": {
+      "mtime_ms": 1797671685919
+    },
+    "src/server/video_service/static_refresh/error_tests.rs": {
+      "mtime_ms": 1797671685919
+    },
+    "src/server/wayland.rs": {
+      "mtime_ms": 1797671685924
+    },
+    "src/service.rs": {
+      "mtime_ms": 1797671685924
+    },
+    "src/tray.rs": {
+      "mtime_ms": 1797671685924
+    },
+    "src/trusted_devices/authority.rs": {
+      "mtime_ms": 1797671685924
+    },
+    "src/trusted_devices/client.rs": {
+      "mtime_ms": 1797671685928
+    },
+    "src/trusted_devices/config.rs": {
+      "mtime_ms": 1797671685928
+    },
+    "src/trusted_devices/host.rs": {
+      "mtime_ms": 1797671685928
+    },
+    "src/trusted_devices/legacy.rs": {
+      "mtime_ms": 1797671685931
+    },
+    "src/trusted_devices/management.rs": {
+      "mtime_ms": 1797671685932
+    },
+    "src/trusted_devices/mod.rs": {
+      "mtime_ms": 1797671685934
+    },
+    "src/trusted_devices/policy.rs": {
+      "mtime_ms": 1797671685934
+    },
+    "src/trusted_devices/storage.rs": {
+      "mtime_ms": 1797671685937
+    },
+    "src/trusted_devices/tests.rs": {
+      "mtime_ms": 1797671685939
+    },
+    "src/trusted_devices/tests/configuration.rs": {
+      "mtime_ms": 1797671685941
+    },
+    "src/trusted_devices/tests/credentials.rs": {
+      "mtime_ms": 1797671685941
+    },
+    "src/trusted_devices/tests/recovery.rs": {
+      "mtime_ms": 1797671685943
+    },
+    "src/ui.rs": {
+      "mtime_ms": 1797671685944
+    },
+    "src/ui/ab.tis": {
+      "mtime_ms": 1797671685946
+    },
+    "src/ui/chatbox.html": {
+      "mtime_ms": 1797671685947
+    },
+    "src/ui/cm.css": {
+      "mtime_ms": 1797671685947
+    },
+    "src/ui/cm.html": {
+      "mtime_ms": 1797671685947
+    },
+    "src/ui/cm.rs": {
+      "mtime_ms": 1797671685950
+    },
+    "src/ui/cm.tis": {
+      "mtime_ms": 1797671685950
+    },
+    "src/ui/common.css": {
+      "mtime_ms": 1797671685952
+    },
+    "src/ui/common.tis": {
+      "mtime_ms": 1797671685955
+    },
+    "src/ui/file_transfer.css": {
+      "mtime_ms": 1797671685955
+    },
+    "src/ui/file_transfer.tis": {
+      "mtime_ms": 1797671685955
+    },
+    "src/ui/grid.tis": {
+      "mtime_ms": 1797671685959
+    },
+    "src/ui/header.css": {
+      "mtime_ms": 1797671685959
+    },
+    "src/ui/header.tis": {
+      "mtime_ms": 1797671685959
+    },
+    "src/ui/index.css": {
+      "mtime_ms": 1797671685959
+    },
+    "src/ui/index.html": {
+      "mtime_ms": 1797671685963
+    },
+    "src/ui/index.tis": {
+      "mtime_ms": 1797671685964
+    },
+    "src/ui/install.html": {
+      "mtime_ms": 1797671685964
+    },
+    "src/ui/install.tis": {
+      "mtime_ms": 1797671685964
+    },
+    "src/ui/msgbox.tis": {
+      "mtime_ms": 1797671685967
+    },
+    "src/ui/port_forward.tis": {
+      "mtime_ms": 1797671685967
+    },
+    "src/ui/printer.tis": {
+      "mtime_ms": 1797671685972
+    },
+    "src/ui/remote.css": {
+      "mtime_ms": 1797671685972
+    },
+    "src/ui/remote.html": {
+      "mtime_ms": 1797671685974
+    },
+    "src/ui/remote.rs": {
+      "mtime_ms": 1797671685974
+    },
+    "src/ui/remote.tis": {
+      "mtime_ms": 1797671685976
+    },
+    "src/ui_cm_interface.rs": {
+      "mtime_ms": 1797671685976
+    },
+    "src/ui_interface.rs": {
+      "mtime_ms": 1797671685979
+    },
+    "src/ui_session_interface.rs": {
+      "mtime_ms": 1797671685980
+    },
+    "src/update_hash.rs": {
+      "mtime_ms": 1797671685980
+    },
+    "src/update_metadata.rs": {
+      "mtime_ms": 1797671685980
+    },
+    "src/update_metadata/artifact.rs": {
+      "mtime_ms": 1797671685984
+    },
+    "src/update_metadata/offline.rs": {
+      "mtime_ms": 1797671685985
+    },
+    "src/update_metadata/offline_tests.rs": {
+      "mtime_ms": 1797671685987
+    },
+    "src/update_metadata_tests.rs": {
+      "mtime_ms": 1797671685989
+    },
+    "src/updater.rs": {
+      "mtime_ms": 1797671685989
+    },
+    "src/updater/artifact.rs": {
+      "mtime_ms": 1797671685989
+    },
+    "src/updater/download.rs": {
+      "mtime_ms": 1797671685993
+    },
+    "src/updater/download/tests.rs": {
+      "mtime_ms": 1797671685994
+    },
+    "src/virtual_display_manager.rs": {
+      "mtime_ms": 1797671685996
+    },
+    "src/whiteboard/client.rs": {
+      "mtime_ms": 1797671685996
+    },
+    "src/whiteboard/linux.rs": {
+      "mtime_ms": 1797671685998
+    },
+    "src/whiteboard/macos.rs": {
+      "mtime_ms": 1797671685998
+    },
+    "src/whiteboard/mod.rs": {
+      "mtime_ms": 1797671685998
+    },
+    "src/whiteboard/server.rs": {
+      "mtime_ms": 1797671686002
+    },
+    "src/whiteboard/win_linux.rs": {
+      "mtime_ms": 1797671686002
+    },
+    "src/whiteboard/windows.rs": {
+      "mtime_ms": 1797671686004
+    },
+    "vcpkg.json": {
+      "mtime_ms": 1797671686006
+    }
+  },
+  "symlinks": {},
+  "user_gitignore": true,
+  "user_gitattributes": true
+}
