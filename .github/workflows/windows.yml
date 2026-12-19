@@ -4,12 +4,19 @@ name: Windows Build
 # Pure Rust build (Sciter UI), no Flutter.
 # Every run publishes its result (exe on success, build.log + status.txt always)
 # to a GitHub release, so it can be read without the Actions web page.
-# Publishing a release named build-* starts a run and receives its result.
+# A timer checks every 15 minutes: if main's latest commit has no build-<sha> release yet,
+# it builds it. (Pushes and releases made through GitHub Helper do not start workflows.)
 
 on:
+  schedule:
+    - cron: "*/15 * * * *"
   workflow_dispatch:
   release:
     types: [published]
+
+concurrency:
+  group: windows-build
+  cancel-in-progress: false
 
 env:
   LLVM_VERSION: "15.0.6"
@@ -18,8 +25,33 @@ env:
   VCPKG_TRIPLET: x86-windows-static
 
 jobs:
+  gate:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      go: ${{ steps.check.outputs.go }}
+      tag: ${{ steps.check.outputs.tag }}
+    steps:
+      - id: check
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ github.event_name }}" = "release" ]; then
+            tag="${{ github.event.release.tag_name }}"
+            case "$tag" in build-*) go=true ;; *) go=false ;; esac
+          else
+            tag="build-${GITHUB_SHA::7}"
+            if gh release view "$tag" -R "$GITHUB_REPOSITORY" >/dev/null 2>&1; then go=false; else go=true; fi
+            [ "${{ github.event_name }}" = "workflow_dispatch" ] && go=true
+          fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "go=$go" >> "$GITHUB_OUTPUT"
+          echo "tag=$tag go=$go"
+
   build-windows:
-    if: github.event_name != 'release' || startsWith(github.event.release.tag_name, 'build-')
+    needs: gate
+    if: needs.gate.outputs.go == 'true'
     runs-on: windows-2022
     permissions:
       contents: write
@@ -31,7 +63,7 @@ jobs:
       - name: Publish start
         uses: softprops/action-gh-release@de2c0eb89ae2a093876385947365aca7b0e5f844 # v1
         with:
-          tag_name: ${{ github.event_name == 'release' && github.event.release.tag_name || format('build-run-{0}', github.run_number) }}
+          tag_name: ${{ needs.gate.outputs.tag }}
           prerelease: true
           files: started.txt
 
@@ -134,7 +166,7 @@ jobs:
         if: always()
         uses: softprops/action-gh-release@de2c0eb89ae2a093876385947365aca7b0e5f844 # v1
         with:
-          tag_name: ${{ github.event_name == 'release' && github.event.release.tag_name || format('build-run-{0}', github.run_number) }}
+          tag_name: ${{ needs.gate.outputs.tag }}
           prerelease: true
           files: |
             status.txt
