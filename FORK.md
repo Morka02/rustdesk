@@ -7,3 +7,7 @@ its controls and UI so remote control works the way AnyDesk does.
 
 - Builds run on GitHub Actions runners.
 - Testing: both the controlling and the controlled side run on one PC.
+
+## Builds
+
+Pushing to `main` runs the Windows build check (`flutter-ci.yml`).
