@@ -58,7 +58,9 @@ jobs:
     steps:
       - name: Announce start
         shell: bash
-        run: echo "started run ${{ github.run_id }} #${{ github.run_number }} at $(date -u +%FT%TZ) commit=${{ github.sha }}" > started.txt
+        run: |
+          echo "started run ${{ github.run_id }} #${{ github.run_number }} at $(date -u +%FT%TZ) commit=${{ github.sha }}" > started.txt
+          echo "build.log not yet produced" > build.log
 
       - name: Publish start
         uses: softprops/action-gh-release@de2c0eb89ae2a093876385947365aca7b0e5f844 # v1
@@ -168,6 +170,7 @@ jobs:
         with:
           tag_name: ${{ needs.gate.outputs.tag }}
           prerelease: true
+          fail_on_unmatched_files: false
           files: |
             status.txt
             build-tail.log
