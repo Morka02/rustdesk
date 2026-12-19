@@ -276,38 +276,8 @@
     ".github/scripts/sign-macos-app.sh": {
       "mtime_ms": 1797671684385
     },
-    ".github/workflows/bridge.yml": {
-      "mtime_ms": 1797671684385
-    },
-    ".github/workflows/ci.yml": {
-      "mtime_ms": 1797671684389
-    },
-    ".github/workflows/clear-cache.yml": {
-      "mtime_ms": 1797671684389
-    },
-    ".github/workflows/fdroid.yml": {
-      "mtime_ms": 1797671684393
-    },
-    ".github/workflows/flutter-build.yml": {
-      "mtime_ms": 1797672058443
-    },
-    ".github/workflows/flutter-ci.yml": {
-      "mtime_ms": 1797672184163
-    },
-    ".github/workflows/flutter-nightly.yml": {
-      "mtime_ms": 1797672039878
-    },
-    ".github/workflows/flutter-tag.yml": {
-      "mtime_ms": 1797671684399
-    },
-    ".github/workflows/pr-evidence-check.yml": {
-      "mtime_ms": 1797671684401
-    },
-    ".github/workflows/third-party-RustDeskTempTopMostWindow.yml": {
-      "mtime_ms": 1797671684403
-    },
-    ".github/workflows/update-webpki-roots.yml": {
-      "mtime_ms": 1797672058735
+    ".github/workflows/windows.yml": {
+      "mtime_ms": 1797673196114
     },
     ".gitignore": {
       "mtime_ms": 1797671910902
@@ -328,7 +298,7 @@
       "mtime_ms": 1797671684420
     },
     "FORK.md": {
-      "mtime_ms": 1797672184177
+      "mtime_ms": 1797673196341
     },
     "GEMINI.md": {
       "mtime_ms": 1797671684425

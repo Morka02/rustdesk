@@ -10,4 +10,4 @@ its controls and UI so remote control works the way AnyDesk does.
 
 ## Builds
 
-Pushing to `main` runs the Windows build check (`flutter-ci.yml`).
+One workflow, `windows.yml`: a single Windows runner builds the pure-Rust (Sciter UI, no Flutter) app and uploads `rustdesk.exe` as an artifact.
