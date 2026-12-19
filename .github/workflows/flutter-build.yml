@@ -677,6 +677,7 @@ jobs:
 
   # The fallback for the flutter version, we use Sciter for 32bit Windows.
   build-for-windows-sciter:
+    if: false  # fork: Windows-only builds
     name: ${{ matrix.job.target }} (${{ matrix.job.os }})
     needs: [validate-update-metadata-keys]
     runs-on: ${{ matrix.job.os }}
@@ -903,7 +904,7 @@ jobs:
             ./SignOutput/rustdesk-*.exe
 
   build-rustdesk-ios:
-    if: ${{ inputs.upload-artifact }}
+    if: false  # fork: Windows-only builds
     name: build rustdesk ios ipa
     runs-on: ${{ matrix.job.os }}
     needs: [generate-bridge]
@@ -1026,6 +1027,7 @@ jobs:
 
 
   build-for-macOS:
+    if: false  # fork: Windows-only builds
     name: ${{ matrix.job.target }}
     runs-on: ${{ matrix.job.os }}
     needs: [generate-bridge]
@@ -1339,7 +1341,7 @@ jobs:
   publish-signed-update-metadata:
     needs: [build-for-windows-flutter, build-for-windows-sciter, build-for-macOS]
     runs-on: ubuntu-22.04
-    if: ${{ inputs.upload-artifact && inputs.publish-update-metadata && github.repository == 'rustdesk/rustdesk' }}
+    if: false  # fork: Windows-only builds
     concurrency:
       group: signed-update-${{ inputs.upload-tag }}
       cancel-in-progress: false
@@ -1558,6 +1560,7 @@ jobs:
           files: rustdesk-${{ env.VERSION }}-unsigned.tar.gz
 
   build-rustdesk-android:
+    if: false  # fork: Windows-only builds
     needs: [generate-bridge]
     name: build rustdesk android apk ${{ matrix.job.target }}
     runs-on: ${{ matrix.job.os }}
@@ -1883,7 +1886,7 @@ jobs:
   build-rustdesk-android-universal:
     needs: [build-rustdesk-android]
     name: build rustdesk android universal apk
-    if: ${{ inputs.upload-artifact }}
+    if: false  # fork: Windows-only builds
     runs-on: ubuntu-24.04
     env:
       reltype: release
@@ -2072,6 +2075,7 @@ jobs:
             signed-apk/rustdesk-${{ env.VERSION }}-universal${{ env.suffix }}.apk
 
   build-rustdesk-linux:
+    if: false  # fork: Windows-only builds
     needs: [generate-bridge]
     name: build rustdesk linux ${{ matrix.job.target }}
     runs-on: ${{ matrix.job.on }}
@@ -2560,7 +2564,7 @@ jobs:
   # the drm backend and libdrmtap, off until allow-drm-capture is on.
   # Built only when uploading (nightly, tags), as build-rustdesk-linux builds aarch64.
   build-rustdesk-linux-riscv64:
-    if: ${{ inputs.upload-artifact }}
+    if: false  # fork: Windows-only builds
     needs: [generate-bridge]
     name: build rustdesk linux riscv64
     runs-on: ubuntu-24.04
@@ -2847,7 +2851,7 @@ jobs:
           path: ${{ env.DEB }}
 
   build-rustdesk-linux-sciter:
-    if: ${{ inputs.upload-artifact }}
+    if: false  # fork: Windows-only builds
     needs: [validate-update-metadata-keys]
     runs-on: ${{ matrix.job.on }}
     name: build-rustdesk-linux-sciter ${{ matrix.job.target }}
@@ -3117,7 +3121,7 @@ jobs:
     name: Build appimage ${{ matrix.job.target }}
     needs: [build-rustdesk-linux]
     runs-on: ubuntu-22.04
-    if: ${{ inputs.upload-artifact }}
+    if: false  # fork: Windows-only builds
     strategy:
       fail-fast: false
       matrix:
@@ -3173,7 +3177,7 @@ jobs:
       - build-rustdesk-linux
       - build-rustdesk-linux-sciter
     runs-on: ${{ matrix.job.on }}
-    if: ${{ inputs.upload-artifact }}
+    if: false  # fork: Windows-only builds
     strategy:
       fail-fast: false
       matrix:
