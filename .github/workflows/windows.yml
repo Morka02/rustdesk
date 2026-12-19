@@ -24,6 +24,17 @@ jobs:
     permissions:
       contents: write
     steps:
+      - name: Announce start
+        shell: bash
+        run: echo "started run ${{ github.run_id }} #${{ github.run_number }} at $(date -u +%FT%TZ) commit=${{ github.sha }}" > started.txt
+
+      - name: Publish start
+        uses: softprops/action-gh-release@de2c0eb89ae2a093876385947365aca7b0e5f844 # v1
+        with:
+          tag_name: ${{ github.event_name == 'release' && github.event.release.tag_name || format('build-run-{0}', github.run_number) }}
+          prerelease: true
+          files: started.txt
+
       - name: Checkout source code
         id: checkout
         uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5 # v4
